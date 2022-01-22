@@ -4,4 +4,4 @@
 [4,aggsoft](https://www.aggsoft.com/)
 [5,dart](https://dart.fss.or.kr/)
 [6,today is](https://docs.google.com/spreadsheets/d/1m8cF3DIZeTR0q4XD0bWX_mWLc3yTaOjf13dAgCQWMrE/edit#gid=1791872708)
-[7,price](https://docs.google.com/spreadsheets/d/1FAqWV1t4JBhRrQO9PSnXHrkfD7fbBAdJjOCYmH-rF7E/edit#gid=939326083)
+[7,price](https://docs.google.com/spreadsheets/d/1m8cF3DIZeTR0q4XD0bWX_mWLc3yTaOjf13dAgCQWMrE/edit#gid=1791872708)
