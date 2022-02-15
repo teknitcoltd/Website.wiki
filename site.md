@@ -4,6 +4,6 @@
 ,[TAP 나사가공](https://docs.google.com/spreadsheets/d/1agsAYW6Bi1TCl1FxVLerY5ovumuhdat5xlZrbJBu7aI/edit#gid=900448341)
 
 
-# 에약 번호: 1104053610
-## 예약 의료기관: 튼튼신경외과의원
-### 예약 의료기관: 튼튼신경외과의원
+1. 예약번호
+1. 의원
+1. 일시
