@@ -1,6 +1,6 @@
 * [site](https://docs.google.com/spreadsheets/d/1F1YifTihaQsqeFcuKR-SbICuuyFszWGjCwmubzIgXe4/edit#gid=605748799)
 * [price](https://docs.google.com/spreadsheets/d/1m8cF3DIZeTR0q4XD0bWX_mWLc3yTaOjf13dAgCQWMrE/edit#gid=1791872708)
 * [EA01-01](https://docs.google.com/spreadsheets/d/1RywCuEetupZw154di57yMBzjMFLLebnrF_N1MXgHDU4/edit#gid=16069398)
-* [TAP 나사가공](https://docs.google.com/spreadsheets/d/1agsAYW6Bi1TCl1FxVLerY5ovumuhdat5xlZrbJBu7aI/edit#gid=900448341)
+* [TAP 나사가공](https://docs.google.com/spreadsheets/d/1agsAYW6Bi1TCl1FxVLerY5ovumuhdat5xlZrbJBu7aI/edit#gid=900448341)TAP 나사가공 구멍지름치수-미터보통나사
 * [excel645](https://docs.google.com/spreadsheets/d/1oVq_WhdDRin3pg8ji-vmXyPQOGRqT2NGwfyF_OY_qn4/edit#gid=0)
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd) 동성정밀
+* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
