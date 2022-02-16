@@ -5,3 +5,4 @@
 * [excel645](https://docs.google.com/spreadsheets/d/1oVq_WhdDRin3pg8ji-vmXyPQOGRqT2NGwfyF_OY_qn4/edit#gid=0)
 * [size](https://docs.google.com/spreadsheets/d/1l81rB40X38NUlQphUYM1DlJXk-F6eb6tNvq7Pt-kDZk/edit#gid=0)
 * [일반 건강검진 결과통보서](https://docs.google.com/spreadsheets/d/1sYGSX8C5Hy9TdIA8yJha84W-07ETAI2FRxgR6lfaqtE/edit#gid=1815421546)
+* [주요 명령어](https://docs.google.com/spreadsheets/d/1ILSE5xMNL-t_rUU_ajY_DZpHweFAXJqc1Hk004VIyA4/edit#gid=0)
