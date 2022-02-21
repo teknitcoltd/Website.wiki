@@ -8,3 +8,4 @@
 * [주요](https://docs.google.com/spreadsheets/d/1ILSE5xMNL-t_rUU_ajY_DZpHweFAXJqc1Hk004VIyA4/edit#gid=0)명령어
 * [to](https://docs.google.com/document/d/17015-hzVGgWkasv14tVf4qe7oBZd-vE3xaSpTAxgiyE/edit)day
 * [lottery](https://m.dhlottery.co.kr/qr.do?method=winQr&v=1003m011020313445m020818263944m031119273743m041215333842q0103064143451975827810)복권
+* [QR](https://docs.google.com/spreadsheets/d/18fwK1L5OPMI3tanMn6IOR6pqULCETGJGJFg2dZCtCMI/edit#gid=0)코드
