@@ -7,4 +7,8 @@
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [youtube](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)
 * [photos](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)
-
+* [ecount](https://www.ecount.com/kr/)-171577YSLEE
+* [농협은행](https://banking.nonghyup.com/)
+* [다나와](https://www.danawa.com/)
+* [모바일 운전면허](https://www.safedriving.or.kr/)
+* [경기지역화폐](https://www.gmoney.or.kr/)
