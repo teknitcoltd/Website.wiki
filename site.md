@@ -29,3 +29,5 @@
 * [samsunglife](https://www.samsunglife.com/)
 * [sou](https://sou.place/)
 * [shinhanbank](https://www.shinhan.com/)
+* [tv-hobbang](http://tv.hobbang.net/)
+* [포항행복수산](https://susanchon.com/)
