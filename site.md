@@ -64,7 +64,7 @@
 * [sgdigital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhancard](https://www.shinhancard.com/)
-* [youtube teknitcoltd](https://www.youtube.com/teknitcoltd)
+* [teknitcoltd](https://www.youtube.com/teknitcoltd)
 * [twitter](https://twitter.com/)
 * [yahoo](https://www.yahoo.com/)
 
