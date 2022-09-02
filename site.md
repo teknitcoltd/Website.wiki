@@ -20,4 +20,4 @@
 * [국세청](https://www.hometax.go.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [부천소풍터미널시간표](http://japong.com/)
+* [부천소풍터미널시간표](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
