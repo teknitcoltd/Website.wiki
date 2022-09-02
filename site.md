@@ -31,3 +31,12 @@
 * [shinhanbank](https://www.shinhan.com/)
 * [tv-hobbang](http://tv.hobbang.net/)
 * [포항행복수산](https://susanchon.com/)
+* [한국감정원](https://www.reb.or.kr/)
+* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
+* [한국의산하](http://www.koreasanha.net/)
+* [한국족보편찬위원회](http://www.allkorean.co.kr/)
+* [한화손해보험](https://www.hwgeneralins.com/)
+* [야놀자](https://www.yanolja.com/)
+* [auction](http://www.auction.co.kr/)
+* [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
+* 
