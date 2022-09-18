@@ -22,7 +22,7 @@
 * [국세청](https://www.hometax.go.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [부동산정보](http://kras.gg.go.kr/)-통합열람
-* [부천소풍](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-terminal-bus-시간표
+* [부천소풍](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-terminal-bus 시간표
 * [기초연금](https://www.bokjiro.go.kr/)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
