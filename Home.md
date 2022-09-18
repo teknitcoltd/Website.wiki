@@ -45,7 +45,7 @@
 * [자격의모든것](https://www.q-net.or.kr/)
 * [전자가족관계](https://efamily.scourt.go.kr/)-등록시스템
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
-* [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)-48GO
+* [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakaobank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
