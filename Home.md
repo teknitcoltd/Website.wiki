@@ -11,7 +11,7 @@
 * [ecount](https://www.ecount.com/kr/)-171577YSLEE
 * [NHbank](https://banking.nonghyup.com/)
 * [다나와](https://www.danawa.com/)
-* [모바일운전면허](https://www.safedriving.or.kr/)
+* [모바일 신분증](https://www.safedriving.or.kr/)-모바일 운전면허증
 * [경기지역화폐](https://www.gmoney.or.kr/)
 * [경주족보18페이지](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -29,7 +29,7 @@
 * [google](https://www.google.co.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [samsunglife](https://www.samsunglife.com/)
-* [sou](https://sou.place/)
+* [sou](https://sou.place/)-(Lucent Block)-부동산 거래 플랫폼
 * [shinhanbank](https://www.shinhan.com/)
 * [tv-hobbang](http://tv.hobbang.net/)
 * [포항행복수산](https://susanchon.com/)
@@ -44,9 +44,9 @@
 * [자동차검사예약](https://www.cyberts.kr/)
 * [자격의모든것](https://www.q-net.or.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
-* [정부24](https://www.gov.kr/)
+* [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [주식회사48GO](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)
-* [kakao](https://www.kakaocorp.com/)
+* [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakaobank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
