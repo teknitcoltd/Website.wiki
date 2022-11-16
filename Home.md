@@ -3,8 +3,8 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
-* [Dart](https://dart.fss.or.kr/)-전자공시시스템
-* [Daum](https://www.daum.net/)
+* [dart](https://dart.fss.or.kr/)-전자공시시스템
+* [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [dong-sung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
@@ -12,7 +12,7 @@
 * [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
 * [ecount](https://www.ecount.com/kr/)-171577-YSLEE
 * [facebook](https://www.facebook.com/)
-* [Github](https://github.com/)
+* [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
