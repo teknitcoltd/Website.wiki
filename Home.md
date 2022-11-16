@@ -26,7 +26,7 @@
 * [LG hellovision mobile](https://direct.lghellovision.net/)
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
-* [MSN](https://www.msn.com/ko-kr/)
+* [msn](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
 * [NH bank](https://banking.nonghyup.com/)
