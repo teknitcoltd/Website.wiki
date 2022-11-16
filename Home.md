@@ -32,7 +32,7 @@
 * [samsunglife](https://www.samsunglife.com/)
 * [sou](https://sou.place/)-(Lucent Block)-부동산거래 플랫폼
 * [shinhanbank](https://www.shinhan.com/)
-* [SK](https://www.skbroadband.com/main.do)
+* [SK-broadband](https://www.skbroadband.com/main.do)
 * [tv-hobbang](http://tv.hobbang.net/)
 * [포항행복수산](https://susanchon.com/)
 * [한국감정원](https://www.reb.or.kr/)
