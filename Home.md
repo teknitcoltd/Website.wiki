@@ -5,12 +5,12 @@
 * [국민건강보험](https://www.nhis.or.kr/)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
-* [모바일신분증](https://www.safedriving.or.kr/)-모바일-운전면허증
+* [모바일신분증](https://www.safedriving.or.kr/)-운전면허증
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보](http://kras.gg.go.kr/)-통합열람
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰
 * [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
-* [자격의모든것](https://www.q-net.or.kr/)
+* [자격의모든것](https://www.q-net.or.kr/)-자격증 확인
 * [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계](https://efamily.scourt.go.kr/)-등록시스템
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
