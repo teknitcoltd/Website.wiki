@@ -15,7 +15,7 @@
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [포항행복수산](https://susanchon.com/)
-* [한국감정원](https://www.reb.or.kr/)
+* [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
