@@ -7,12 +7,12 @@
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [모바일신분증](https://www.safedriving.or.kr/)-운전면허증
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
-* [부동산정보](http://kras.gg.go.kr/)-통합열람
+* [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰
 * [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
 * [자격의모든것](https://www.q-net.or.kr/)-자격증 확인
 * [자동차검사예약](https://www.cyberts.kr/)
-* [전자가족관계](https://efamily.scourt.go.kr/)-등록시스템
+* [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [포항행복수산](https://susanchon.com/)
 * [한국감정원](https://www.reb.or.kr/)
@@ -23,7 +23,7 @@
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)-기초연금
-* [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
+* [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-소풍
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
@@ -35,7 +35,7 @@
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)-photos
 * [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
-* [ecount](https://www.ecount.com/kr/)-171577-YSLEE
+* [ecount](https://www.ecount.com/kr/)-171577-yslee
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
@@ -52,7 +52,7 @@
 * [LG hellovision mobile](https://direct.lghellovision.net/)
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
-* [msn](https://www.msn.com/ko-kr/)
+* [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
 * [NH bank](https://banking.nonghyup.com/)
@@ -64,7 +64,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [sou](https://sou.place/)-(Lucent Block)-부동산거래 플랫폼
+* [SOU](https://sou.place/)-(Lucent Block)-부동산거래 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
