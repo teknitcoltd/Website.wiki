@@ -69,7 +69,7 @@
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
-* [vjw](https://vjw-lp.digital.go.jp/ko/)-입국 수속 온라인 서비스
+* [vjw](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
 * [yahoo](https://www.yahoo.com/)
 * [yanolja](https://www.yanolja.com/)
