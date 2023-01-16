@@ -5,6 +5,7 @@
 * [국민건강보험](https://www.nhis.or.kr/)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
+* [동행복권](https://dhlottery.co.kr/)
 * [모바일신분증](https://www.safedriving.or.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
