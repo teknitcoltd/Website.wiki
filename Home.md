@@ -16,6 +16,7 @@
 * [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
+* [주식회사 48GO](https://docs.google.com/spreadsheets/d/1m90LPEYL4czvZ5xY6fODuRp4NM0E5yvHLhYZrCdKiMU/edit#gid=0)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
