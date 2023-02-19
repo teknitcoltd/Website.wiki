@@ -67,11 +67,11 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)
+* [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
 * [twitter](https://twitter.com/)
-* [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
+* [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)-입국 수속 온라인 서비스
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
 * [yahoo](https://www.yahoo.com/)
 * [yanolja](https://www.yanolja.com/)
