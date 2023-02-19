@@ -46,7 +46,7 @@
 * [ikea](https://www.ikea.com/kr/ko/)
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao bank](https://www.kakaobank.com/)
-* [kbcard](https://card.kbcard.com/)
+* [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
@@ -65,7 +65,7 @@
 * [sgdigital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
-* [shinhan card](https://www.shinhancard.com/)
+* [shinhan card](https://www.shinhancard.com/)-PAY
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
 * [TV hobbang](http://tv.hobbang.net/)
