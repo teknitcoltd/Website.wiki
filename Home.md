@@ -29,7 +29,7 @@
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
-* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
+* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-부천(소풍)터미널 버스시간표 및 요금표
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
