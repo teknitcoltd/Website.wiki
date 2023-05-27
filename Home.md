@@ -13,7 +13,7 @@
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰으로 요금제 바꿈
 * [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
 * [자격의모든것](https://www.q-net.or.kr/)-공단에 방문하여 사진 부착
-* [자동차검사예약](https://www.cyberts.kr/)-다음 정기검사는 2024년1월20일 이전까지
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024년1월20일 이전까지
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
