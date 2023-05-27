@@ -7,20 +7,20 @@
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
-* [모바일신분증](https://www.safedriving.or.kr/)-모바일 운전면허증
+* [모바일신분증](https://www.safedriving.or.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰으로 요금제 바꿈
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
 * [자격의모든것](https://www.q-net.or.kr/)-공단에 방문하여 사진 부착
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024년1월20일 이전까지
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
-* [정부24](https://www.gov.kr/)-모바일 주민등록증
+* [정부24](https://www.gov.kr/)
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
 * [청와대예약하기](https://reserve1.opencheongwadae.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
-* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)-엑셀자격증(ITQ 정보기술자격)
+* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
 * [한국의산하](http://www.koreasanha.net/)
 * [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
@@ -44,7 +44,7 @@
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
-* [hometax](https://www.hometax.go.kr/)-국세청
+* [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao bank](https://www.kakaobank.com/)
@@ -68,11 +68,11 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)-PAY
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
+* [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
 * [twitter](https://twitter.com/)
-* [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)-입국에 필요한 신고를 웹에서 할수있는 서비스
+* [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
 * [yahoo](https://www.yahoo.com/)
 * [yanolja](https://www.yanolja.com/)
