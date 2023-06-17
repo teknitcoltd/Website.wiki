@@ -1,5 +1,5 @@
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18#page)-3권-177P
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/)-3권-177P
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험](https://www.nhis.or.kr/)
@@ -11,7 +11,7 @@
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023년은 ***님의 적성검사기간입니다
-* [인터넷등기소](http://www.iros.go.kr/PMainJ.jsp)
+* [인터넷등기소](http://www.iros.go.kr/)
 * [자격의모든것](https://www.q-net.or.kr/)-공단에 방문하여 사진 부착
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024년1월20일 이전까지
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
