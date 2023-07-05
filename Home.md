@@ -1,4 +1,4 @@
-* [Teknitcoltd](https://docs.google.com/spreadsheets/d/1VxYQB6Z7hyYkczu1aj2VK1khApH-7gS0r76eOvCBrtU/edit#gid=469663635)-twitter
+* [Teknitcoltd](https://docs.google.com/document/d/1zd3FaSz5fSHDixYC40gkmaN6DljQtGY6mlQRzudBn6E/edit)-twitter
 * [경기지역화폐](https://www.gmoney.or.kr/)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권-177p
 * [경주이씨중앙화수회](http://gjlee.org/)
