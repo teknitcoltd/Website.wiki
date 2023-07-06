@@ -71,7 +71,6 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknit](https://blog.naver.com/teknit)-blog
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
