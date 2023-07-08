@@ -47,7 +47,7 @@
 * [google](https://www.google.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
-* [instagram](https://www.instagram.com/teknitcoltd/)
+* [instagram](https://www.instagram.com/)
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
