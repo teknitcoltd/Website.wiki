@@ -11,7 +11,7 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
-* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023년은 ***님의 적성검사기간입니다
+* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023년은 ***님의 적성검사 기간입니다
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023년도 재산세를 납부했다
 * [자격의모든것](https://www.q-net.or.kr/)-공단에 방문하여 사진 부착
