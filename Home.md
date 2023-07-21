@@ -74,6 +74,7 @@
 * [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
+* [threads](https://www.threads.net/)
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
