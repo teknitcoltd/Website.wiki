@@ -3,7 +3,7 @@
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권-177p
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023년도 건강검진을 받았다.
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023-07-06 건강검진을 받았다.
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [동행복권](https://dhlottery.co.kr/)
@@ -11,11 +11,11 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
-* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023년은 ***님의 적성검사 기간입니다
+* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023-12-31 까지 ***님의 적성검사 기간입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-2023년도 재산세를 납부했다
+* [인터넷지로](https://www.giro.or.kr/index.giro)-2023-07-19 재산세를 납부했다.
 * [자격의모든것](https://www.q-net.or.kr/)-공단에 방문하여 자격증에 사진 부착
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024년1월20일 이전까지
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024-01-20 이전까지 받아야합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
