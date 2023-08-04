@@ -1,6 +1,6 @@
 * [EC story](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권.177p
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨 대동보(1978년도)-3권.177p
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06 건강검진을 받았다.
@@ -10,8 +10,8 @@
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16 SK알뜰폰으로 요금제(LTE 든든아이즈 200분/3.5G) 바꿈.
-* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023.12.31 까지 ***님의 적성검사 기간 입니다.
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16 SK 알뜰폰으로 요금제(LTE 든든아이즈 200분/3.5G) 바꿈.
+* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023.12.31 까지 이**님의 적성검사 기간 입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19 재산세를 납부했다.
 * [자격의모든것](https://www.q-net.or.kr/)-자격증에 사진 부착은 공단에 방문하여야 합니다.
@@ -74,7 +74,7 @@
 * [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
-* [threads](https://www.threads.net/)-스레드
+* [threads](https://www.threads.net/)
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
