@@ -13,7 +13,7 @@
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16 SK 알뜰폰으로 요금제(LTE 든든아이즈 200분/3.5G) 바꿈.
 * [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023.12.31 까지 이**님의 적성검사 기간 입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19 재산세를 납부했다.
+* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19 재산세를 납부하고, 2023.08.12 주민세를 납부했다.
 * [자격의모든것](https://www.q-net.or.kr/)-자격증에 사진 부착은 공단에 방문하여야 합니다.
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024.01.20 이전까지 받아야 합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
