@@ -5,7 +5,7 @@
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06 건강검진을 받았다.
 * [국민연금공단](https://www.nps.or.kr/)
-* [굽네치킨](https://order.goobne.co.kr:8481/)
+* [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
