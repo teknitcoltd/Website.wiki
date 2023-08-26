@@ -27,6 +27,8 @@
 * [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
+* [aodrkaskan-photos](https://photos.google.com/album/AF1QipN6R6XiP61QIrj2Xrm8dpMA1tvCSmK5N3tUHCa1)
+* [aodrkaskan-](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtubes
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
