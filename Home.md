@@ -18,8 +18,6 @@
 * [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
-* [청남대](https://chnam.chungbuk.go.kr/index.do)
-* [청와대예약하기](https://reserve1.opencheongwadae.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
