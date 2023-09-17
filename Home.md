@@ -1,30 +1,30 @@
 * [E-moment](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권.177p
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06 건강검진을 받았다.
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16 SK 알뜰폰으로 요금제(LTE 든든아이즈 200분/3.5G) 바꿈.
-* [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)-2023.12.31 까지 이**님의 적성검사 기간 입니다.
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)
+* [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19 재산세를 납부하고,   2023.08.12 주민세를 납부했다.
-* [자격의모든것](https://www.q-net.or.kr/)-자격증에 사진 부착은 공단에 방문하여야 합니다.
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024.01.20 이전까지 받아야 합니다.
+* [인터넷지로](https://www.giro.or.kr/index.giro)
+* [자격의모든것](https://www.q-net.or.kr/)
+* [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
 * [청와대예약하기](https://reserve1.opencheongwadae.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
-* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)-정보기술자격(ITQ).excel
+* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
 * [한국의산하](http://www.koreasanha.net/)
-* [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
+* [한국예탁결재원](https://evote.ksd.or.kr/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-photo
@@ -33,7 +33,7 @@
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
-* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-부천(소풍)터미널 버스시간표 및 요금표
+* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
@@ -49,7 +49,7 @@
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
-* [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
+* [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)
