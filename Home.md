@@ -27,8 +27,8 @@
 * [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
-* [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-photos
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtubes
+* [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-photo
+* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
@@ -73,7 +73,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtubes
+* [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
