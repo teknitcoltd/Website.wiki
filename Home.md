@@ -13,16 +13,16 @@
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.가입
 * [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)
+* [인터넷지로](https://www.giro.or.kr/index.giro)-재산세,주민세
 * [자격의모든것](https://www.q-net.or.kr/)
-* [자동차검사예약](https://www.cyberts.kr/)
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
 * [한국의산하](http://www.koreasanha.net/)
-* [한국예탁결재원](https://evote.ksd.or.kr/)
+* [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-photo
