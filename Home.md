@@ -47,7 +47,7 @@
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
-* [investing](https://kr.investing.com)
+* [investing](https://kr.investing.com)-세계주요지수
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
