@@ -10,7 +10,7 @@
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT알뜰폰 2022.11.16.가입
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입 2022.11.16.
 * [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-재산세,주민세
@@ -20,7 +20,7 @@
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
-* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)-정보 기술자격(ITQ),excel
+* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)-정보,기술자격(ITQ),excel
 * [한국의산하](http://www.koreasanha.net/)
 * [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표시스템
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
