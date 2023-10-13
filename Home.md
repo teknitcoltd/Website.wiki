@@ -11,7 +11,7 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입-2022.11.16
-* [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
+* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차면허증 갱신-2023.10.24 
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-재산세-2023.07.19 주민세-2023.08.12 납부했다.
 * [자격의모든것](https://www.q-net.or.kr/)-자격증 진위확인-1977.04.26
