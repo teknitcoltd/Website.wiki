@@ -3,19 +3,19 @@
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진-20230706
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진-2023.07.06
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입-20221116
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입-2022.11.16
 * [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-재산세,주민세
-* [자격의모든것](https://www.q-net.or.kr/)-자격증 진위확인-19770426
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차
+* [인터넷지로](https://www.giro.or.kr/index.giro)-재산세-2023.07.19 주민세-2023.08.12 납부했다.
+* [자격의모든것](https://www.q-net.or.kr/)-자격증 진위확인-1977.04.26
+* [자동차검사예약](https://www.cyberts.kr/)-K3자동차 다음 정기검사는-2024.01.20 이전까지 받아야 합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/)
