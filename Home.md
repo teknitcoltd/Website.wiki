@@ -8,6 +8,7 @@
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
+* [모바일 신분증](https://www.mobileid.go.kr/)-모바일 자동차운전면허증 등록-2023.10.24.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입-2022.11.16
