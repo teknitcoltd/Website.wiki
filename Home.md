@@ -73,6 +73,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
+* [teknitcoltd](https://photos.app.goo.gl/ELpTKm8Y9y6fFu1aA)-photo
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
 * [twitter](https://twitter.com/)
