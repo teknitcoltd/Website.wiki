@@ -49,10 +49,10 @@
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
-* [kakao](https://www.kakaocorp.com/)
+* [kakao](https://www.kakaocorp.com/)-pc talk은 기술과 서비스에서,서비스-카카오톡-windows-(pc talk)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
-* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스-온라인트레이닝 항목의 다운로드센터를 클릭합니다.
+* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
