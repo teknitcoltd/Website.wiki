@@ -52,7 +52,7 @@
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
-* [kbsec](https://www.kbsec.com/)
+* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스-온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
