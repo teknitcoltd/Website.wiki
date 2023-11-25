@@ -66,7 +66,7 @@
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/)
 * [samsung life](https://www.samsunglife.com/)
-* [sgdigital](http://www.sgdigital.kr/)
+* [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)-PAY
