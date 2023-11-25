@@ -71,7 +71,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)-PAY
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)
+* [SOU](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
