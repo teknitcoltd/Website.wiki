@@ -58,7 +58,7 @@
 * [korbit](https://lightning.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
 * [LG hellovision](https://direct.lghellovision.net/)-TV,인터넷 2021.03.04.-2024.03.03. 월/26,400원에 3년계약함.
-* [melon](https://www.melon.com/)
+* [Melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
