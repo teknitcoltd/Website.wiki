@@ -46,7 +46,7 @@
 * [GitHub](https://github.com/)
 * [Google](https://www.google.co.kr/)
 * [Hometax](https://www.hometax.go.kr/)
-* [ikea](https://www.ikea.com/kr/ko/)
+* [IKEA](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
 * [kakao](https://www.kakaocorp.com/)-pc talk은 기술과 서비스에서,서비스-카카오톡-windows-(pc talk)
