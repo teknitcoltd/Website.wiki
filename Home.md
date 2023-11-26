@@ -44,7 +44,7 @@
 * [ECOUNT](https://www.ecount.com/kr/)-ERP
 * [Facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
-* [google](https://www.google.co.kr/)
+* [Google](https://www.google.co.kr/)
 * [Hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
