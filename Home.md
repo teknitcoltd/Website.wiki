@@ -41,7 +41,7 @@
 * [DB손해보험](https://www.idbins.com/)
 * [DONGSUNG](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ECOUNT](https://www.ecount.com/kr/)
+* [ECOUNT](https://www.ecount.com/kr/)-ERP
 * [Facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
 * [google](https://www.google.co.kr/)
