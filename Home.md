@@ -15,7 +15,7 @@
 * [안전운전통합민원](https://www.safedriving.or.kr/)-자동차운전면허증 적성검사기간-2028.01.01.-2028.12.31.
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-재산세-2023.07.19. 주민세-2023.08.12.
-* [자격의모든것](https://www.q-net.or.kr/)-자격증진위확인-1977.04.26.
+* [자격의모든것](https://www.q-net.or.kr/)-자격증 진위확인-1977.04.26.
 * [자동차검사예약](https://www.cyberts.kr/)-검사기간은 2023.12.20.-2024.02.20.까지입니다.예약은 2023.12.10.부터입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
