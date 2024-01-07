@@ -73,6 +73,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
+* [teknitcoltd](https://onedrive.live.com/?authkey=%21ABNYieYYgpk%2D6aw&id=B3313DA0091A6176%21147&cid=B3313DA0091A6176)-오정동
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
 * [twitter](https://twitter.com/)
