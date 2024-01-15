@@ -3,18 +3,18 @@
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978年(戊午)刊)-3권-177P
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06.-건강검진
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06.-건강검진을 받음.
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
-* [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-모바일 자동 차운전면허증 등록
+* [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-모바일 자동차 운전면허증 등록함.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19.-재산세 납부함   2023.08.12.-주민세 납부함
+* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19.-재산세 납부함.   2023.08.12.-주민세 납부함.
 * [자격의모든것](https://www.q-net.or.kr/)-1977.04.26.-자격증 진위확인
 * [자동차검사예약](https://www.cyberts.kr/)-2024.01.22.-K3 자동차 정기검사 예약일은 월요일입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
@@ -53,7 +53,7 @@
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
-* [kbstar](https://www.kbstar.com/)-2024.01.13.-적십자회비 납부함
+* [kbstar](https://www.kbstar.com/)-2024.01.13.-적십자회비 납부함.
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
