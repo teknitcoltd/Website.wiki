@@ -8,15 +8,15 @@
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
-* [모바일신분증 ](https://www.mobileid.go.kr/)-자동차 모바일 운전면허증
+* [모바일신분증 ](https://www.mobileid.go.kr/)-자동차운전면허증
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입
 * [안전운전통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
-* [자격의모든것](https://www.q-net.or.kr/)-자격증 진위확인
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 정기검사예약
+* [자격의모든것](https://www.q-net.or.kr/)-자격증진위확인
+* [자동차검사예약](https://www.cyberts.kr/)-K3-정기검사예약
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/)
@@ -72,7 +72,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)-PAY
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
+* [SOU](https://sou.place/)-Lucentblock 부동산 토큰증권플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
