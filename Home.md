@@ -50,7 +50,7 @@
 * [IKEA](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
-* [kakao](https://www.kakaocorp.com/)
+* [kakao](https://www.kakaocorp.com/)-
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)
