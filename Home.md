@@ -16,7 +16,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](https://www.q-net.or.kr/)
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 정기 검사예약
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 정기검사예약
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/)
