@@ -56,6 +56,7 @@
 * [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
+* [kia](https://update.kia.com/KR/KO/Main)-네비게이션 업데이트
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
