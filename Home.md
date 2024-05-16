@@ -38,13 +38,13 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [danawa](https://www.danawa.com/)
-* [DAUM](https://www.daum.net/)
+* [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [DONGSUNG](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecoecrg](http://naver.me/5zl0vJQJ)-photo
-* [ECOUNT](https://www.ecount.com/kr/)-ERP
-* [Facebook](https://www.facebook.com/)
+* [ecount](https://www.ecount.com/kr/)-ERP
+* [facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
 * [Google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
