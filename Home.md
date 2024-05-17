@@ -26,7 +26,6 @@
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
-* [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-2023
 * [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-2024
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
@@ -42,7 +41,6 @@
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecoecrg](http://naver.me/5zl0vJQJ)-photo
 * [ecount](https://www.ecount.com/kr/)-ERP
 * [facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
