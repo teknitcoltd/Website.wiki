@@ -26,7 +26,7 @@
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
-* [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-2024
+* [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
 * [AppSheet](https://appsheet.com)
