@@ -34,7 +34,7 @@
 * [AUCTION](http://www.auction.co.kr/)
 * [AUTODESK drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
-* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
+* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-소풍
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [danawa](https://www.danawa.com/)
