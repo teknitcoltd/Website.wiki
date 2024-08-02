@@ -11,7 +11,7 @@
 * [모바일신분증 ](https://www.mobileid.go.kr/)-자동차-모바일운전면허증
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [스레드](https://www.threads.net/@teknitcoltd)
+* [스레드](https://www.threads.net/@teknitcoltd)-@teknitcoltd
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT-알뜰폰가입
 * [안전운전통합민원](https://www.safedriving.or.kr/)-자동차운전면허증-적성검사
 * [인터넷등기소](http://www.iros.go.kr/)
