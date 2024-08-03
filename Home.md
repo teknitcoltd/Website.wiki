@@ -79,7 +79,7 @@
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
-* [twitter](https://x.com)
+* [twitter](https://x.com)-/teknitcoltd
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/seekWantedMain.do)
 * [yahoo](https://www.yahoo.com/)
