@@ -1,4 +1,3 @@
-  [korbit](https://lightning.korbit.co.kr/)
 * BTC비트코인
 * ENJ엔진코인
 * ETH이더리움
