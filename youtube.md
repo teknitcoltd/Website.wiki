@@ -1,7 +1,7 @@
 * [나훈아/노래모음](https://www.youtube.com/watch?v=W4JYfUcDCMU)
 * [남진/노래모음](https://www.youtube.com/watch?v=V3FP45YNOLg)
 * [배호/노래모음](https://www.youtube.com/watch?v=M9Uf_FNkvU8)
-* [송대관/노래모음](https://www.youtube.com/watch?v=2TXN9ZL3-eQ)
+* [송대관/해뜰날(1975)(가사)](https://www.youtube.com/watch?v=FM9zrKwXXVU)
 * [일본어/필수/기본조사](https://www.youtube.com/watch?v=P6dVVKj9JHY)
 * [정원/무작정 걷고싶어(LP music)](https://www.youtube.com/watch?v=0VwBss-6OI4)
 * [흘러간옛노래듣기/추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
