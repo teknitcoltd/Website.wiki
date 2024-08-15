@@ -1,5 +1,5 @@
 * [나훈아/노래모음](https://www.youtube.com/watch?v=W4JYfUcDCMU)
-* [남진/노래모음](https://www.youtube.com/watch?v=V3FP45YNOLg)
+* [남진/가슴아프게](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-)
 * [배호/노래모음](https://www.youtube.com/watch?v=M9Uf_FNkvU8)
 * [송대관/해뜰날(1975)(가사)](https://www.youtube.com/watch?v=FM9zrKwXXVU)
 * [일본어/필수/기본조사](https://www.youtube.com/watch?v=P6dVVKj9JHY)
