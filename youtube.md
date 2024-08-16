@@ -1,6 +1,7 @@
 * [1956/도미/청포도 사랑](https://www.youtube.com/watch?v=Jno83bes-38)
 * [1967/배호/안개낀 장충단공원](https://www.youtube.com/watch?v=0w5HOqd4Hms)
 * [1968/정원/무작정 걷고싶어](https://www.youtube.com/watch?v=0VwBss-6OI4)
+* [1969/박건/사랑은 계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
 * [1972/나훈아/머나먼 고향](https://www.youtube.com/watch?v=F8hLIsGl_yU)
 * [1972/남진/님과 함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
 * [1976/투에이스(금과은)/빗속을 둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
