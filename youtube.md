@@ -4,4 +4,5 @@
 * [송대관/해뜰날/1975](https://www.youtube.com/watch?v=FM9zrKwXXVU)
 * [일본어/필수/기본조사](https://www.youtube.com/watch?v=P6dVVKj9JHY)
 * [정원/무작정 걷고싶어(LP music)](https://www.youtube.com/watch?v=0VwBss-6OI4)
+* [투에이스(금과은)/빗속을 둘이서/1976](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [흘러간옛노래듣기/추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
