@@ -6,4 +6,4 @@
 * [1972/남진/님과 함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
 * [1976/투에이스(금과은)/빗속을 둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [흘러간옛노래듣기/추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
-* [일본어/필수/기본조사](https://www.youtube.com/watch?v=P6dVVKj9JHY)
+* [일본어/필수/기본조사/1편](https://www.youtube.com/watch?v=P6dVVKj9JHY)
