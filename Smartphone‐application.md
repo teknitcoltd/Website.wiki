@@ -1,6 +1,6 @@
 * [모바일 건강보험증](https://play.google.com/store/search?q=%EB%AA%A8%EB%B0%94%EC%9D%BC+%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EC%A6%9D&c=apps)
 * [모바일 운전면허증](https://play.google.com/store/apps/details?id=kr.go.mobileid)
-* [삼성 월렛](https://play.google.com/store/apps/details?id=com.samsung.android.spay)
+* [삼성 월렛](https://play.google.com/store/apps/details?id=com.samsung.android.spay)-신한카드
 * [시티즌코난](https://play.google.com/store/search?q=%EC%BD%94%EB%82%9C%EC%95%B1&c=apps)
 * [신한은행 SOL뱅크](https://play.google.com/store/apps/details?id=com.shinhan.sbanking)-스마트폰 뱅킹
 * [신한은행 SOL페이](https://play.google.com/store/apps/details?id=com.shcard.smartpay)-신한카드
