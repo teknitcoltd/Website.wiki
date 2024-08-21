@@ -4,7 +4,7 @@
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진
-* [국민연금공단](https://www.nps.or.kr/)
+* [국민연금공단](https://www.nps.or.kr/)-가입내역 조회
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
