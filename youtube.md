@@ -11,6 +11,7 @@
 * [1972/남진/님과함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
 * [1973/박인희/모닥불](https://www.youtube.com/watch?v=KXd354f4zkg)
 * [1974/정미조/휘파람을 부세요](https://www.youtube.com/watch?v=TYnMOwnQJuM)
+* [1975/이종용/너](https://www.youtube.com/watch?v=CJYnSmwJkX4)
 * [1976/투에이스(금과은)/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=BF6ZPMpb_SQ)
 * [흘러간옛노래듣기/추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
