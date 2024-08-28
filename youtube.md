@@ -1,4 +1,5 @@
 * [1956/도미/청포도사랑](https://www.youtube.com/watch?v=Jno83bes-38)
+* [1959/박재홍/유정천리](https://www.youtube.com/watch?v=AetZ0YAhgE8)
 * [1963/박재란/님](https://www.youtube.com/watch?v=hj4el9WJ07c)
 * [1964/이미자/동백아가씨](https://www.youtube.com/watch?v=y8ChOe12BLs)
 * [1966/최희준/하숙생](https://www.youtube.com/watch?v=46DhY9Vqurs)
