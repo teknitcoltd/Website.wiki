@@ -24,7 +24,6 @@
 * [영어/기초단어/800개](https://www.youtube.com/watch?v=wlirL0MvWys)
 * [경주이씨 평리공파 후 모산공파](https://www.youtube.com/watch?v=FiS8dlB8IiA)
 
-* [1966/최희준/하숙생](https://youtu.be/QQXAO6jK5jg)
 
 
 
