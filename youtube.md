@@ -18,6 +18,7 @@
 * [1976/투에이스(금과은)/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=BF6ZPMpb_SQ)
+* [시대별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)
 * [흘러간옛노래듣기/추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [일본어/기본조사/1편](https://www.youtube.com/watch?v=P6dVVKj9JHY)
 * [일본어/기본조사/2편](https://www.youtube.com/watch?v=6l5Jsrx53XM)
