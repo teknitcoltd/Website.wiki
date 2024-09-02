@@ -1,6 +1,5 @@
 * [1956/도미/청포도사랑](https://www.youtube.com/watch?v=Jno83bes-38)
 * [1964/이미자/동백아가씨](https://www.youtube.com/watch?v=y8ChOe12BLs)
-* [1966/차중락/낙엽따라 가버린 사랑](https://www.youtube.com/watch?v=NgMTf20rP78)
 * [1967/배호/안개낀장충단공원](https://www.youtube.com/watch?v=0w5HOqd4Hms)
 * [1968/정원/무작정걷고싶어](https://www.youtube.com/watch?v=0VwBss-6OI4)
 * [1969/박건/사랑은계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
