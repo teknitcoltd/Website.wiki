@@ -15,8 +15,7 @@
 * [일본어/기본조사/2편](https://www.youtube.com/watch?v=6l5Jsrx53XM)
 * [영어/기초단어/800개](https://www.youtube.com/watch?v=wlirL0MvWys)
 * [경주이씨 평리공파 후 모산공파](https://www.youtube.com/watch?v=FiS8dlB8IiA)
-* [신도불량탐정(상편)](https://www.youtube.com/watch?v=VrAkS94A3nY)
-* [신도불량탐정(하편)](https://www.youtube.com/watch?v=NLJIxt6tsEU)
+
 
 
 
