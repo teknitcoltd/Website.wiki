@@ -13,6 +13,7 @@
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [스레드](https://www.threads.net/@teknitcoltd)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT-알뜰폰가입
+* [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-자동차운전면허증-적성검사
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
