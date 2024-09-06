@@ -43,7 +43,7 @@
 * [danawa](https://www.danawa.com/)
 * [DAUM](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)-프로미라이프 실손의료비보험1804/무배당/
-* [dongsung](http://www.dong-sung.co.kr/)
+* [DONGSUNG](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)-ERP
 * [facebook](https://www.facebook.com/)
