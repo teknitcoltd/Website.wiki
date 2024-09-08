@@ -10,7 +10,7 @@
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=BF6ZPMpb_SQ)
 * [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)
-* [흘러간 옛노래 듣기](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
+* [추억의 가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [폴모리악단의 경음악](https://www.youtube.com/watch?v=CisNclQMFIw)
 * [전자올겐 경음악](https://www.youtube.com/watch?v=WqMH0L0WEb0)
 * [서부영화](https://www.youtube.com/watch?v=I9FdK1QNvAw)
