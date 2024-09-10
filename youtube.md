@@ -15,6 +15,7 @@
 * [전자올겐 경음악](https://www.youtube.com/watch?v=WqMH0L0WEb0)
 * [서부영화 음악](https://www.youtube.com/watch?v=I9FdK1QNvAw)
 * [1967/왕우/의리의 사나이 외팔이](https://www.dailymotion.com/video/x8iar0c)
+* [The Chinese Boxer](https://www.youtube.com/watch?v=R5EQJL3PDsA)
 * [일본어/기본조사/1편](https://www.youtube.com/watch?v=P6dVVKj9JHY)
 * [일본어/기본조사/2편](https://www.youtube.com/watch?v=6l5Jsrx53XM)
 * [영어/기초단어/800개](https://www.youtube.com/watch?v=wlirL0MvWys)
