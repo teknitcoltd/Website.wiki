@@ -18,6 +18,8 @@
 * [1961/Sad Movies/Sue Thompson](https://www.youtube.com/watch?v=IVxFbpMhn64)
 * [1967/San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=obsAUJHMOZs)
 * [1967/Susanna/珊珊](https://www.youtube.com/watch?v=alJE6GU1lSY)
+* [1970/Proud Mary/Tom Jones](https://www.youtube.com/watch?v=5Z7rnYJyV7c)
+* [1978/Rivers of Babylon/Boney M](https://www.youtube.com/watch?v=fKcqSTZVTV4)
 * [Hotel California/Eagles](https://www.youtube.com/watch?v=24y5rhSOZ5g)
 * [Delilah/Tom Jones](https://www.youtube.com/watch?v=lkzL7-nZHL0)
 * [Proud Mary/Tom Jones](https://www.youtube.com/watch?v=5Z7rnYJyV7c)
