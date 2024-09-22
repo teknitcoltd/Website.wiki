@@ -16,7 +16,7 @@
 * [경쾌한 추억의 올드팝](https://www.youtube.com/watch?v=rtLEIGD7IL8)
 * [서부영화 음악](https://www.youtube.com/watch?v=I9FdK1QNvAw)
 * [1961/Sad Movies/Sue Thompson](https://www.youtube.com/watch?v=IVxFbpMhn64)
-* [San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=obsAUJHMOZs)
+* [1967/San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=obsAUJHMOZs)
 * [Hotel California/Eagles](https://www.youtube.com/watch?v=24y5rhSOZ5g)
 * [Delilah/Tom Jones](https://www.youtube.com/watch?v=lkzL7-nZHL0)
 * [Proud Mary/Tom Jones](https://www.youtube.com/watch?v=5Z7rnYJyV7c)
