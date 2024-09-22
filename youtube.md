@@ -15,7 +15,7 @@
 * [전자올겐 경음악](https://www.youtube.com/watch?v=WqMH0L0WEb0)
 * [경쾌한 추억의 올드팝](https://www.youtube.com/watch?v=rtLEIGD7IL8)
 * [서부영화 음악](https://www.youtube.com/watch?v=I9FdK1QNvAw)
-* [Sad Movies/Sue Thompson](https://www.youtube.com/watch?v=IVxFbpMhn64)
+* [1961/Sad Movies/Sue Thompson](https://www.youtube.com/watch?v=IVxFbpMhn64)
 * [San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=obsAUJHMOZs)
 * [Hotel California/Eagles](https://www.youtube.com/watch?v=24y5rhSOZ5g)
 * [Delilah/Tom Jones](https://www.youtube.com/watch?v=lkzL7-nZHL0)
