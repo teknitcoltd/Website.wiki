@@ -16,7 +16,7 @@
 * [경쾌한 추억의 올드팝](https://www.youtube.com/watch?v=rtLEIGD7IL8)
 * [서부영화 음악](https://www.youtube.com/watch?v=I9FdK1QNvAw)
 * [1961/Sad Movies/Sue Thompson](https://www.youtube.com/watch?v=-PQU2qJ7k64)
-* [1967/San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=obsAUJHMOZs)
+* [1967/San Francisco/Scott McKenzie](https://www.youtube.com/watch?v=Ai3X85XpK7s)
 * [1967/Susanna/珊珊](https://www.youtube.com/watch?v=alJE6GU1lSY)
 * [1970/Proud Mary/Tom Jones](https://www.youtube.com/watch?v=5Z7rnYJyV7c)
 * [1978/Rivers of Babylon/Boney M](https://www.youtube.com/watch?v=fKcqSTZVTV4)
