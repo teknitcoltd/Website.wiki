@@ -11,6 +11,7 @@
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=BF6ZPMpb_SQ)
 * [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
+* [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
 * [폴모리악단의 경음악](https://www.youtube.com/watch?v=CisNclQMFIw)
 * [전자올겐 경음악](https://www.youtube.com/watch?v=WqMH0L0WEb0)
 * [경쾌한 추억의 올드팝](https://www.youtube.com/watch?v=rtLEIGD7IL8)
