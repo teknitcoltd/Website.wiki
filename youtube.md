@@ -2,7 +2,7 @@
 * [1967/배호/안개낀장충단공원](https://www.youtube.com/watch?v=0w5HOqd4Hms)
 * [1968/정원/무작정걷고싶어](https://www.youtube.com/watch?v=0VwBss-6OI4)
 * [1969/박건/사랑은계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
-* [1969/나훈아/사랑은눈물의씨앗](https://www.youtube.com/watch?v=IQuuHZ70Wh8)
+* [1969/나훈아/임 그리워](https://www.youtube.com/watch?v=aq4yTzK-JYU)
 * [1972/남진/님과함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
 * [1974/정미조/휘파람을 부세요](https://www.youtube.com/watch?v=TYnMOwnQJuM)
 * [1975/이종용/너](https://www.youtube.com/watch?v=CJYnSmwJkX4)
