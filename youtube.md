@@ -1,5 +1,4 @@
 * [1956/도미/청포도사랑](https://www.youtube.com/watch?v=Jno83bes-38)
-* [1967/배호/안개낀장충단공원](https://www.youtube.com/watch?v=0w5HOqd4Hms)
 * [1968/정원/무작정걷고싶어](https://www.youtube.com/watch?v=0VwBss-6OI4)
 * [1969/박건/사랑은계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
 * [1969/나훈아/임 그리워](https://www.youtube.com/watch?v=aq4yTzK-JYU)
@@ -9,6 +8,7 @@
 * [1976/투에이스/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=BF6ZPMpb_SQ)
+* [배호](https://www.youtube.com/watch?v=oNQ885w3NMA)
 * [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
