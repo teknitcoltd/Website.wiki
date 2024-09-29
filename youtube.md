@@ -11,7 +11,7 @@
 * [배호](https://www.youtube.com/watch?v=oNQ885w3NMA)
 * [남진](https://www.youtube.com/watch?v=YQgI-eGeOvE)
 * [나훈아](https://www.youtube.com/watch?v=2hbYTj0Ug8s)
-* [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)
+* [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)-xlsx
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
 * [폴모리악단의 경음악](https://www.youtube.com/watch?v=CisNclQMFIw)
