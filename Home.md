@@ -34,16 +34,16 @@
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
 * [AppSheet](https://appsheet.com)
-* [AUCTION](http://www.auction.co.kr/)
-* [AUTODESK drive](https://drive.autodesk.com/)
+* [auction](http://www.auction.co.kr/)
+* [Autodesk Drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
 * [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-소풍
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [danawa](https://www.danawa.com/)
-* [DAUM](https://www.daum.net/)
+* [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)-프로미라이프 실손의료비보험1804/무배당/
-* [DONGSUNG](http://www.dong-sung.co.kr/)
+* [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)-ERP
 * [facebook](https://www.facebook.com/)
@@ -51,7 +51,7 @@
 * [Google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
 * [Hometax](https://www.hometax.go.kr/)-연말정산간소화
-* [IKEA](https://www.ikea.com/kr/ko/)
+* [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
 * [kakao](https://www.kakaocorp.com/)-pc talk
