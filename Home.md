@@ -50,7 +50,7 @@
 * [GitHub](https://github.com/)
 * [Google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
-* [Hometax](https://www.hometax.go.kr/)-연말정산간소화
+* [hometax](https://www.hometax.go.kr/)-연말정산간소화
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
