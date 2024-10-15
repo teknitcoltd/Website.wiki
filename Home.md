@@ -54,12 +54,12 @@
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
-* [kakao](https://www.kakaocorp.com/)-pc talk
+* [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
-* [kbcard](https://card.kbcard.com/)-PAY
+* [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
-* [kia](https://update.kia.com/KR/KO/Main)-네비게이션 업데이트
+* [kia](https://update.kia.com/KR/KO/Main)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
@@ -76,7 +76,7 @@
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
-* [shinhan card](https://www.shinhancard.com/)-PAY
+* [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
