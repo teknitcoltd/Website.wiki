@@ -1,6 +1,6 @@
 * [가물치](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-1978年(戊午)刊.3권.177
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-1978年(戊午)刊,3권,177p
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
