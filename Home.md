@@ -1,6 +1,6 @@
 * [가물치](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-1978年(戊午)刊-3권-177P
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-1978年(戊午)刊-3권-177
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
@@ -32,7 +32,7 @@
 * [한화손해보험](https://www.hwgeneralins.com/)-차도리 ECO 운전자보험1804/무배당/
 * [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
-* [AGG software](https://www.aggsoft.com/)-cnc syntex editor
+* [AGG software](https://www.aggsoft.com/)
 * [appSheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
