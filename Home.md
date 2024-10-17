@@ -6,6 +6,7 @@
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr)
+* [동양인쇄문구](http://kingpr.inspi.kr)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [모바일신분증 ](https://www.mobileid.go.kr/)
