@@ -21,4 +21,4 @@
 * [PASS by SKT](https://play.google.com/store/apps/details?id=com.sktelecom.tauth)
 * [QR code scanner&Reader](https://play.google.com/store/apps/details?id=cn.kyszd120.qrscanner)
 * [Threads, an Instagram app](https://play.google.com/store/apps/details?id=com.instagram.barcelona)
-* [wear wearable galaxy](https://play.google.com/store/search?q=wearable+galaxy&c=apps)-samsung gear
+* [wear wearable galaxy](https://play.google.com/store/search?q=wearable+galaxy&c=apps)
