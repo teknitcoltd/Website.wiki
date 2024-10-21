@@ -64,7 +64,7 @@
 * [korail](https://www.letskorail.com/)
 * [korbit](https://lightning.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
-* [LG hellovision](https://direct.lghellovision.net/)-TV,인터넷가입
+* [LG hellovision](https://direct.lghellovision.net/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
