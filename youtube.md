@@ -25,7 +25,6 @@
 * [1978/Rivers of Babylon/Boney M](https://www.youtube.com/watch?v=fKcqSTZVTV4)
 * [Hotel California/Eagles](https://www.youtube.com/watch?v=24y5rhSOZ5g)
 * [Delilah/Tom Jones](https://www.youtube.com/watch?v=lkzL7-nZHL0)
-* [Proud Mary/Tom Jones](https://www.youtube.com/watch?v=5Z7rnYJyV7c)
 * [El Condor Pasa/Leo Rojas](https://www.youtube.com/watch?v=GIjWI9dgPrY)
 * [1967/왕우/의리의 사나이 외팔이](https://www.dailymotion.com/video/x8iar0c)
 * [The Chinese Boxer](https://www.youtube.com/watch?v=R5EQJL3PDsA)
