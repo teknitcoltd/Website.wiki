@@ -5,5 +5,6 @@
 * [MP-3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [MP-4](https://drive.google.com/drive/folders/1TRJ9YaI1bI7m_6u4RGMCdo6BBLbBLQK2?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
+* [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [text](https://drive.google.com/drive/folders/1Mfqle9s0AeWEAJJyAPLuYAaOz3apEzt_?usp=drive_link)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
