@@ -33,7 +33,7 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
+* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)
 * [appSheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
@@ -82,7 +82,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://www.youtube.com/teknitcoltd)
+* [teknitcoltd](https://www.youtube.com/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
 * [visit Japan web](https://vjw-lp.digital.go.jp/ko/)
