@@ -1,4 +1,4 @@
-* [1978-戊午年刊](https://drive.google.com/drive/folders/1-e8oAqqQeSbM2yPPVblJRhPHtUFKSe2Z?usp=drive_link)
+* [戊午年刊-1978](https://drive.google.com/drive/folders/1-e8oAqqQeSbM2yPPVblJRhPHtUFKSe2Z?usp=drive_link)
 * [거물대리](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
