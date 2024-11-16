@@ -1,5 +1,4 @@
 * [kakao story ](https://story.kakao.com/essi1952)
-* [가물치](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -14,7 +13,6 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [실손24](https://www.silson24.or.kr/)
-* [스레드](https://www.threads.net/@teknitcoltd)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)
