@@ -8,6 +8,7 @@
 * [AppSheet](https://play.google.com/store/search?q=appsheet+app&c=apps)
 * [Google 드라이브](https://play.google.com/store/apps/details?id=com.google.android.apps.docs)
 * [Google 어시스턴트](https://play.google.com/store/search?q=%EC%96%B4%EC%8B%9C%EC%8A%A4%ED%84%B4%ED%8A%B8+%EC%95%B1&c=apps)
+* [Google Gemini](https://play.google.com/store/apps/details?id=com.google.android.apps.bard)
 * [Google Home](https://play.google.com/store/search?q=home&c=apps)
 * [KaKao Bank](https://play.google.com/store/apps/details?id=com.kakaobank.channel)
 * [KaKao Story](https://play.google.com/store/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4%EC%8A%A4%ED%86%A0%EB%A6%AC+%EC%95%B1&c=apps)
