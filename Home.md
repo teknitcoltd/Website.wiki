@@ -1,6 +1,6 @@
 * [kakao story ](https://story.kakao.com/essi1952)
 * [경기지역화폐](https://www.gmoney.or.kr/)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(戊午年刊-1978)-평3-177p
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
