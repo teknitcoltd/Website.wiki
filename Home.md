@@ -15,7 +15,7 @@
 * [실손24](https://www.silson24.or.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [아하사전](http://aha-dic.com/)
-* [안전운전통합민원](https://www.safedriving.or.kr/)
+* [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](https://www.q-net.or.kr/)
