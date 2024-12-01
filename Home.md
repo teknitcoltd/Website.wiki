@@ -22,7 +22,7 @@
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사기간은: 2025.12.20.-2026.01.20.까지입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
-* [카카오톡](https://download-forum.co.kr/entry/kakaotalk)
+* [카카오톡](https://download-forum.co.kr/entry/kakaotalk)-PC버전 다운로드
 * [코원하우스](https://www.coone.co.kr/)
 * [포항행복수산](https://susanchon.com/)
 * [한국부동산감정원](https://www.reb.or.kr/)
