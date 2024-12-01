@@ -42,7 +42,7 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [danawa](https://www.danawa.com/)
-* [daum](https://www.daum.net/)
+* [Daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
