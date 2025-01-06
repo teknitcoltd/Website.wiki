@@ -1,4 +1,4 @@
-* DAUM: essi****
+* DAUM: essi****,
 * GITHUB:  teknit*****, 맹***,
 * GOOGLE: essi****, teknit*****, ecoec**, 맹***, 맹****, 맹*****, 유**, 부**, 사**,
 * INSTAGRAM, THREADS: teknit*****,
