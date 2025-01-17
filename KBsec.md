@@ -13,7 +13,7 @@
 * [디젠스.113810](https://finance.naver.com/item/main.nhn?code=113810)
 * [삼성E&A.028050](https://finance.naver.com/item/main.nhn?code=028050)-2024.07.30.-113.10%
 * [삼성전자.005930](https://finance.naver.com/item/main.nhn?code=005930)
-* [삼성중공업.010140](https://finance.naver.com/item/main.nhn?code=010140)-2025.01.16.-118.40%
+* [삼성중공업.010140](https://finance.naver.com/item/main.nhn?code=010140)-2025.01.17.-122.02%
 * [삼천리자전거.024950](https://finance.naver.com/item/main.nhn?code=024950)
 * [삼화페인트.000390](https://finance.naver.com/item/main.nhn?code=000390)
 * [세종텔레콤.036630](https://finance.naver.com/item/main.nhn?code=036630)
