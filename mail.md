@@ -2,5 +2,5 @@
 * GITHUB:  t**********, 맹***,
 * GOOGLE: essi****, t**********, ecoec**, 맹***, 맹****, 맹*****, 유**, 부**, 사**,
 * INSTAGRAM, THREADS: t**********,
-* MSN: essi****, t**********, young****, young****2012,-2025, 오**,
+* MSN: essi****, t**********, ecoec**, young****, young****2012,-2025, 오**, 유**, 부**,
 * NAVER: essi****, ecoec**, 대**,
