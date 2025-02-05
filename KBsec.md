@@ -18,7 +18,7 @@
 * [삼화페인트.000390](https://finance.naver.com/item/main.nhn?code=000390)
 * [세종텔레콤.036630](https://finance.naver.com/item/main.nhn?code=036630)
 * [신풍제약.019170](https://finance.naver.com/item/main.naver?code=019170)
-* [쌍방울.102280](https://finance.naver.com/item/main.nhn?code=102280)
+* [쌍방울.102280](https://finance.naver.com/item/main.nhn?code=102280)-TRY
 * [에이비프로바이오.195990](https://finance.naver.com/item/main.nhn?code=195990)
 * [영진약품.003520](https://finance.naver.com/item/main.nhn?code=003520)
 * [이아이디.093230](https://finance.naver.com/item/main.nhn?code=093230)
