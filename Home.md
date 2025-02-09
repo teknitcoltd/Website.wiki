@@ -69,7 +69,7 @@
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
-* [nextrade](https://www.nextrade.co.kr/)
+* [nextrade](https://www.nextrade.co.kr/)-새로운 증권거래 플랫폼
 * [NH bank](https://banking.nonghyup.com/)
 * [PDF-JPG](https://www.ilovepdf.com/ko)
 * [rosa0189](https://blog.naver.com/rosa0189)
@@ -80,7 +80,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [sou](https://sou.place/)
+* [sou](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
 * [threads](https://www.threads.net/)
