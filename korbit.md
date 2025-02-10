@@ -9,5 +9,5 @@
 * SAND.샌드박스
 * WEMIX.위믹스
 * XEC.이캐시
-* XRP.리플
+* XRP.엑스알피
 * XTZ.테조스
