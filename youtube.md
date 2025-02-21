@@ -11,7 +11,6 @@
 * [배호](https://www.youtube.com/watch?v=oNQ885w3NMA)
 * [남진](https://www.youtube.com/watch?v=YQgI-eGeOvE)
 * [나훈아](https://www.youtube.com/watch?v=2hbYTj0Ug8s)
-* [년도별 유행가](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?gid=0#gid=0)-xlsx
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
 * [폴모리악단의 경음악](https://www.youtube.com/watch?v=CisNclQMFIw)
@@ -28,11 +27,7 @@
 * [El Condor Pasa/Leo Rojas](https://www.youtube.com/watch?v=GIjWI9dgPrY)
 * [1967/왕우/의리의 사나이 외팔이](https://www.dailymotion.com/video/x8iar0c)
 * [The Chinese Boxer](https://www.youtube.com/watch?v=R5EQJL3PDsA)
-* [일본어/기본조사/1편](https://www.youtube.com/watch?v=P6dVVKj9JHY)
-* [일본어/기본조사/2편](https://www.youtube.com/watch?v=6l5Jsrx53XM)
-* [영어/기초단어/800개](https://www.youtube.com/watch?v=wlirL0MvWys)
-* [慶州李氏 시조,가문을 빛낸선조들](https://www.youtube.com/watch?v=EQjy7gh1i3g&t=239s)
-* [慶州李氏 평리공파 후 모산공파](https://www.youtube.com/watch?v=FiS8dlB8IiA)
+
 
 
 
