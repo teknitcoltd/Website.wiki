@@ -3,7 +3,6 @@
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
-* [kakao story](https://story.kakao.com/essi1952)
 * [knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [movie](https://drive.google.com/drive/folders/1TRJ9YaI1bI7m_6u4RGMCdo6BBLbBLQK2?usp=drive_link)
 * [music](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
