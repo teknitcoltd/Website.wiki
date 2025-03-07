@@ -83,7 +83,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
+* [TEKnitcoltd](https://www.youtube.com/user/teknitcoltd)
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
 * [visit Japan web](https://vjw-lp.digital.go.jp/ko/)
