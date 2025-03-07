@@ -32,7 +32,7 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [Arial](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
+* [AODrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
