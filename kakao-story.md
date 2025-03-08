@@ -1,1 +1,0 @@
-* [kakao story](https://story.kakao.com/essi1952)
