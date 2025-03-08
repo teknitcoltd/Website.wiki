@@ -57,6 +57,7 @@
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
+* [kakao story](https://story.kakao.com/essi1952)
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
