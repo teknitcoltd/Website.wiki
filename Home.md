@@ -32,8 +32,8 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [Arial](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
-* [anwkrwjd](https://1drv.ms/f/c/B3313DA0091A6176/EszabSMIL8lAjpRu3JabKJQBI-qy9IRlhVsdU-JM9gUg1A?e=kTo5U9)
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
+* [Anwkrwjd](https://1drv.ms/f/c/B3313DA0091A6176/EszabSMIL8lAjpRu3JabKJQBI-qy9IRlhVsdU-JM9gUg1A?e=kTo5U9)
+* [Aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
@@ -85,7 +85,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
+* [Teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
 * [visit Japan web](https://vjw-lp.digital.go.jp/ko/)
