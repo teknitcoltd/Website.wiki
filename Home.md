@@ -11,7 +11,6 @@
 * [모바일 신분증](https://www.mobileid.go.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [스레드](https://www.threads.net/@teknitcoltd)
 * [실손24](https://www.silson24.or.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [아하사전](http://aha-dic.com/)
@@ -85,6 +84,7 @@
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Arial
 * [teknitcoltd](https://1drv.ms/f/c/B3313DA0091A6176/EszabSMIL8lAjpRu3JabKJQBI-qy9IRlhVsdU-JM9gUg1A?e=kTo5U9)-DCIM
+* [teknitcoltd](https://www.threads.net/@teknitcoltd)-Threads
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
