@@ -32,7 +32,7 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [AGG software](https://www.aggsoft.com/)
-* [Aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
+* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
 * [appsheet](https://appsheet.com)
 * [Arial](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
 * [auction](http://www.auction.co.kr/)
@@ -42,7 +42,7 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/) 
 * [danawa](http://www.danawa.com/)
-* [DAUM](https://www.daum.net/)
+* [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
