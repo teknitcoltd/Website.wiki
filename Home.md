@@ -84,7 +84,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://1drv.ms/f/c/B3313DA0091A6176/EszabSMIL8lAjpRu3JabKJQBI-qy9IRlhVsdU-JM9gUg1A?e=kTo5U9)
+* [teknitcoltd](https://1drv.ms/f/c/B3313DA0091A6176/EszabSMIL8lAjpRu3JabKJQBI-qy9IRlhVsdU-JM9gUg1A?e=kTo5U9)-DCIM
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
