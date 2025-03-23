@@ -31,7 +31,6 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [AGG software](https://www.aggsoft.com/)
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
