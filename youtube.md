@@ -19,6 +19,7 @@
 * [1975/인기가요](https://www.youtube.com/watch?v=w_O9RSNJst0)
 * [1976/인기가요](https://www.youtube.com/watch?v=woO5F1v8P4M&list=RDwoO5F1v8P4M&start_radio=1)
 * [1977/인기가요](https://www.youtube.com/watch?v=Vhq6-P5ICAE&list=RDVhq6-P5ICAE&start_radio=1)
+* [1978/인기가요](https://www.youtube.com/watch?v=VEIb8hd-Dhs&list=RDVEIb8hd-Dhs&start_radio=1)
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
 * [폴모리악단의 경음악](https://www.youtube.com/watch?v=CisNclQMFIw)
