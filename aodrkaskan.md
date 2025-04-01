@@ -3,7 +3,7 @@
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
-* [KBsec](https://drive.google.com/drive/folders/1dwKKGtYA0lI1ke95P-odb90rmjnVp8Zb?usp=sharing)
+* [KBsec](https://docs.google.com/spreadsheets/d/1Q3zn3pqBo00lnKGNb8vqQAiCHhAjWWynqBetEPToCIM/edit?usp=sharing)
 * [kakao story](https://story.kakao.com/essi1952)
 * [knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [korbit](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
