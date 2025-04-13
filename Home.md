@@ -49,6 +49,7 @@
 * [hidigital](https://www.hidigital.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
+* [in](https://www.linkedin.com/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
