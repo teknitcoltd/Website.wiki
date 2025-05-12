@@ -47,6 +47,7 @@
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
+* [hipass](https://www.hipass.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [in](https://www.linkedin.com/)-Linkedin
