@@ -18,5 +18,6 @@
 * [text](https://drive.google.com/drive/folders/1Mfqle9s0AeWEAJJyAPLuYAaOz3apEzt_?usp=drive_link)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [wallet](https://docs.google.com/spreadsheets/d/1FjV6s1y6EdJ25w27gYB5Bze-MuDYfmg5LEjJquhBnw0/edit?usp=sharing)
+* [web sites](https://docs.google.com/spreadsheets/d/1AV1HGK0GLa_cMBmWDw03TvPrhgdCAqqNHIQcWjBA7LM/edit?gid=0#gid=0)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
 * [youtube](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
