@@ -21,5 +21,5 @@
 * [web sites](https://docs.google.com/spreadsheets/d/1AV1HGK0GLa_cMBmWDw03TvPrhgdCAqqNHIQcWjBA7LM/edit?gid=0#gid=0)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
 * [youtube](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
-* [표암제](https://pyeonaek.ugyo.net/vr/webVR/pyoam/index.jsp)
+* [경주이씨 표암화수회 VR 체험](https://pyeonaek.ugyo.net/vr/webVR/pyoam/index.jsp)
 * [대안동](https://www.youtube.com/watch?v=ksXo2jz_FrA)
