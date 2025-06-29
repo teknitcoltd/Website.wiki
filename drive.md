@@ -15,7 +15,6 @@
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1dOMn9sKNidFiaZMGqwoF_qIqs5ktURx76crXpUEf9OM/edit?gid=0#gid=0)
 * [Smartphone‐application](https://docs.google.com/spreadsheets/d/1ZALZ2Hr6t0dScqZbmO_D3bCACjfS7asKirW3AxLn_uw/edit?usp=sharing)-Galaxy S24 / SM-S921N
-* [text](https://drive.google.com/drive/folders/1Mfqle9s0AeWEAJJyAPLuYAaOz3apEzt_?usp=drive_link)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [wallet](https://docs.google.com/spreadsheets/d/1FjV6s1y6EdJ25w27gYB5Bze-MuDYfmg5LEjJquhBnw0/edit?usp=sharing)
 * [web sites](https://docs.google.com/spreadsheets/d/1AV1HGK0GLa_cMBmWDw03TvPrhgdCAqqNHIQcWjBA7LM/edit?gid=0#gid=0)
