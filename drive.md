@@ -20,4 +20,5 @@
 * [web sites](https://docs.google.com/spreadsheets/d/1AV1HGK0GLa_cMBmWDw03TvPrhgdCAqqNHIQcWjBA7LM/edit?gid=0#gid=0)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
 * [youtube](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
+* [연산군(燕山君)10년의 생원시 목록](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=B)-모산공
 * [대안동](https://www.youtube.com/watch?v=ksXo2jz_FrA)
