@@ -30,6 +30,7 @@
 * [한국역대인물 종합정보시스템](http://people.aks.ac.kr/)
 * [한국예탁결재원](https://evote.ksd.or.kr/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
+* [한국학자료통합플랫폼](https://kdp.aks.ac.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
