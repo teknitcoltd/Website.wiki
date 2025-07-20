@@ -1,5 +1,4 @@
 * [가사](https://drive.google.com/drive/folders/1PIkbk-_ciesVZdVg-gnOn3Nhud-zlAJ7)
-* [예약](https://docs.google.com/spreadsheets/d/1dwPXeciO2r70hMJ80e1M2VLubf2d7mkCayE-LvpG_tc/edit?gid=0#gid=0)
 * [DCIM](https://drive.google.com/drive/folders/1ojqd-z_9iLc4EHlQg8Oty1SFE7rh08zr?usp=drive_link)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
@@ -14,6 +13,7 @@
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1dOMn9sKNidFiaZMGqwoF_qIqs5ktURx76crXpUEf9OM/edit?gid=0#gid=0)
+* [schedule](https://docs.google.com/spreadsheets/d/1dwPXeciO2r70hMJ80e1M2VLubf2d7mkCayE-LvpG_tc/edit?gid=0#gid=0)
 * [Smartphone‐application](https://docs.google.com/spreadsheets/d/1ZALZ2Hr6t0dScqZbmO_D3bCACjfS7asKirW3AxLn_uw/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
 * [threads](https://www.threads.com/@teknitcoltd)
