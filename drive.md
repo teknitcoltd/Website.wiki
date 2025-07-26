@@ -12,10 +12,10 @@
 * [MP4](https://drive.google.com/drive/folders/1TRJ9YaI1bI7m_6u4RGMCdo6BBLbBLQK2?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
-* [reference](https://docs.google.com/spreadsheets/d/1dOMn9sKNidFiaZMGqwoF_qIqs5ktURx76crXpUEf9OM/edit?gid=0#gid=0)
 * [schedule](https://docs.google.com/spreadsheets/d/1dwPXeciO2r70hMJ80e1M2VLubf2d7mkCayE-LvpG_tc/edit?gid=0#gid=0)
 * [smartphone‐application](https://docs.google.com/spreadsheets/d/1ZALZ2Hr6t0dScqZbmO_D3bCACjfS7asKirW3AxLn_uw/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
+* [teknitcoltd](https://docs.google.com/spreadsheets/d/10pEpdGlw8fOH31LrBK4pqiWleSUhweTdHY2wggc6UJs/edit?usp=drive_link)-reference
 * [threads](https://www.threads.com/@teknitcoltd)
 * [web sites](https://docs.google.com/spreadsheets/d/1AV1HGK0GLa_cMBmWDw03TvPrhgdCAqqNHIQcWjBA7LM/edit?gid=0#gid=0)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)-spreadsheet-file
