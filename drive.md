@@ -13,7 +13,7 @@
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1dwPXeciO2r70hMJ80e1M2VLubf2d7mkCayE-LvpG_tc/edit?gid=0#gid=0)
-* [reference](https://docs.google.com/spreadsheets/d/1p74qJNW8bY2LAOq8RxDukdZUS7oNsS-wQ_u3o3Wrm9Q/edit?usp=sharing)
+* [reference](https://drive.google.com/drive/folders/1iv5Jjs-ttdMnAjzr0JyOdyg-i4KP1aCU?usp=sharing)
 * [smartphone‐application](https://docs.google.com/spreadsheets/d/1ZALZ2Hr6t0dScqZbmO_D3bCACjfS7asKirW3AxLn_uw/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
 * [threads](https://www.threads.com/@teknitcoltd)
