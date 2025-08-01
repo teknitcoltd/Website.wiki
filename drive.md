@@ -12,7 +12,7 @@
 * [MP4](https://drive.google.com/drive/folders/1TRJ9YaI1bI7m_6u4RGMCdo6BBLbBLQK2?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
-* [schedule](https://docs.google.com/spreadsheets/d/1dwPXeciO2r70hMJ80e1M2VLubf2d7mkCayE-LvpG_tc/edit?gid=0#gid=0)
+* [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
 * [reference](https://docs.google.com/spreadsheets/d/1TVeUP8iS5qR3flBhh33wnBufCYuUmCBXo1_oxkPoRlY/edit?usp=drive_link)
 * [smartphone‐application](https://docs.google.com/spreadsheets/d/1ZALZ2Hr6t0dScqZbmO_D3bCACjfS7asKirW3AxLn_uw/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
