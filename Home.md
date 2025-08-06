@@ -28,7 +28,6 @@
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)
 * [한국역대인물종합정보시스템](http://people.aks.ac.kr/)
-* [한국예탁결재원](https://evote.ksd.or.kr/)
 * [한국의 과거급제자](https://kdp.aks.ac.kr/inde/main?itemId=8)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
@@ -57,6 +56,7 @@
 * [in](https://www.linkedin.com/)-Linkedin
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
+* [K-vote](https://evote.ksd.or.kr/)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
