@@ -84,8 +84,6 @@
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
-* [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [twitter](https://x.com)
