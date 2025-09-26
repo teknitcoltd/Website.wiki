@@ -68,7 +68,7 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
-* [LG hellovision](https://direct.lghellovision.net/)
+* [LG hellovision](https://www.lghellovision.net/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
