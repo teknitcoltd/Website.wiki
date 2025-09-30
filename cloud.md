@@ -5,7 +5,7 @@
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [instagram](https://www.instagram.com/teknitcoltd)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
-* [kakao talk](https://drive.google.com/drive/folders/1pU6t8l1qstl2BKj_jcA9vJJpKjBfJISM?usp=sharing)-dnflehdsp[우리동네]
+* [kakao talk](https://drive.google.com/drive/folders/1pU6t8l1qstl2BKj_jcA9vJJpKjBfJISM?usp=sharing)-우리동네
 * [kakao story](https://story.kakao.com/essi1952)
 * [KBsec](https://docs.google.com/spreadsheets/d/1Q3zn3pqBo00lnKGNb8vqQAiCHhAjWWynqBetEPToCIM/edit?usp=sharing)
 * [knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
