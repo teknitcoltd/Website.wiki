@@ -55,7 +55,6 @@
 * [hipass](https://www.hipass.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
-* [in](https://www.linkedin.com/)-Linkedin
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
 * [K-vote](https://evote.ksd.or.kr/)
@@ -70,6 +69,7 @@
 * [korea](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)
+* [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
