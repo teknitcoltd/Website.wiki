@@ -64,6 +64,7 @@
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
 * [kia](https://update.kia.com/KR/KO/Main)
+* [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
