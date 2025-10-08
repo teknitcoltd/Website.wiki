@@ -67,7 +67,7 @@
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
-* [korea](https://korean.visitkorea.or.kr/)
+* [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)
 * [LinkedIn](https://www.linkedin.com/)
