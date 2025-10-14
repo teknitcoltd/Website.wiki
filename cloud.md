@@ -24,6 +24,7 @@
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
 * [zkzkdhxhr25](https://drive.google.com/drive/folders/14mTnjNRIJeZczD6y5Lh-HRYZq8lc7gpP?usp=sharing)-DCIM
 * [zkzkdhxhr25](https://www.youtube.com/channel/UCAXvj6YhjV545yor2YbF8rQ)
+* [경주이씨족보 甲子(1684)원문보기](https://archive.history.go.kr/image/viewer.do?catalogId=DGJ032_02_08R0001)
+* [대안동](https://www.youtube.com/watch?v=ksXo2jz_FrA)
 * [한국역대인물](http://people.aks.ac.kr/front/dirSer/exm/exmKingExmSubPeopleList.aks?classCode=S1&className=%EC%83%9D%EC%9B%90%EC%8B%9C&hyeonjeon=EST&kingName=%EC%97%B0%EC%82%B0%EA%B5%B0%28%E7%87%95%E5%B1%B1%E5%90%9B%29&kingYear=10&exmYear=1504&exmName=%EC%8B%9D%EB%85%84%EC%8B%9C%28%E5%BC%8F%E5%B9%B4%E8%A9%A6%29&exmYMDL=1504-08-01L0&cur_page_num=1&page_per_num=100&sort_column=EXM_TYPE&isEQ=false&kristalSearchArea=B)-24세 이해(李蟹)
 * [한국의 과거급제자](https://kdp.aks.ac.kr/inde/indeData?itemId=8&gubun=%EC%A1%B0%EC%84%A0%EC%83%9D%EC%9B%90&gubun2=%EC%97%B0%EC%82%B0%EA%B5%B0(1495~1506)&gubun3=1504%EB%85%84(%EC%97%B0%EC%82%B0%EA%B5%B0%2010)%20%EC%8B%9D%EB%85%84%EC%8B%9C&gubun4=&id=POKS.PEOPLE.exm_ppl.EXM_SA_6JOa_1504_001640&pageUnit=100&pageIndex=1)-24세 이해(李蟹)
-* [대안동](https://www.youtube.com/watch?v=ksXo2jz_FrA)
