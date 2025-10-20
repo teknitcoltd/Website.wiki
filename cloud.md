@@ -20,6 +20,7 @@
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
 * [threads](https://www.threads.com/@teknitcoltd)
+* [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
 * [zkzkdhxhr25](https://drive.google.com/drive/folders/14mTnjNRIJeZczD6y5Lh-HRYZq8lc7gpP?usp=sharing)-DCIM
 * [zkzkdhxhr25](https://www.youtube.com/channel/UCAXvj6YhjV545yor2YbF8rQ)
 * [한국역대인물](http://people.aks.ac.kr/front/dirSer/exm/exmKingExmSubPeopleList.aks?classCode=S1&className=%EC%83%9D%EC%9B%90%EC%8B%9C&hyeonjeon=EST&kingName=%EC%97%B0%EC%82%B0%EA%B5%B0%28%E7%87%95%E5%B1%B1%E5%90%9B%29&kingYear=10&exmYear=1504&exmName=%EC%8B%9D%EB%85%84%EC%8B%9C%28%E5%BC%8F%E5%B9%B4%E8%A9%A6%29&exmYMDL=1504-08-01L0&cur_page_num=1&page_per_num=100&sort_column=EXM_TYPE&isEQ=false&kristalSearchArea=B)-24세 이해(李蟹)
