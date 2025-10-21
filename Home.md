@@ -24,6 +24,7 @@
 * [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
+* [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)
 * [카카오톡](https://download-forum.co.kr/entry/kakaotalk)
 * [코원하우스](https://www.coone.co.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
