@@ -1,4 +1,4 @@
-* [Access](https://docs.google.com/spreadsheets/d/1AgLEbLPljL-sjXUGeKo62dJXDxdoaBVq5-0N1BGa3kY/edit?usp=sharing)
+* [Access](https://docs.google.com/spreadsheets/d/1PwbkyXC7nOfA_kID1BRdRbM81kJPVY7c1ZJdNUDk0pg/edit?usp=sharing)
 * [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -17,7 +17,7 @@
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
-* [reference](https://docs.google.com/spreadsheets/d/1A809YpJdsVZVWePKWeqbELwukxO-nf6cjsQzSuCQXOU/edit?gid=0#gid=0)
+* [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [smartphone application](https://docs.google.com/spreadsheets/d/1kbBlfOCAI-U811KwGYodn5aX7iXteUg-68yEFazrhvo/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
