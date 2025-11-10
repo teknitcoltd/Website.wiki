@@ -44,6 +44,7 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [clovanote](https://clovanote.naver.com/)
+* [copilot](https://copilot.microsoft.com/)
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
