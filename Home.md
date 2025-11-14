@@ -69,7 +69,7 @@
 * [kia](https://update.kia.com/KR/KO/Main)
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
-* [korbit](https://exchange.korbit.co.kr/)
+* [korbit](https://www.korbit.co.kr/trade/?market=btc-krw)
 * [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)
