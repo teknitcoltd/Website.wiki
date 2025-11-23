@@ -20,7 +20,7 @@
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [smartphone application](https://docs.google.com/spreadsheets/d/1kbBlfOCAI-U811KwGYodn5aX7iXteUg-68yEFazrhvo/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-Memo
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
+* [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
 * [zkzkdhxhr25](https://drive.google.com/drive/folders/14mTnjNRIJeZczD6y5Lh-HRYZq8lc7gpP?usp=sharing)-DCIM
