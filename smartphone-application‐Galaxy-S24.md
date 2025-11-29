@@ -1,1 +1,1 @@
-Galaxy S24 / SM-S921N
+* [AppSheet](https://play.google.com/store/search?q=appsheet+app&c=apps)
