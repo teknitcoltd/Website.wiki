@@ -25,10 +25,3 @@
 * [pass by SKT](https://play.google.com/store/search?q=pass+skt&c=apps)
 * [QR code scanner&Reader](https://play.google.com/store/apps/details?id=cn.kyszd120.qrscanner)
 * [Threads](https://play.google.com/store/apps/details?id=com.instagram.barcelona)
-
-
-
-
-
-
-
