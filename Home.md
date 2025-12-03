@@ -45,6 +45,7 @@
 * [citi bank](https://www.citibank.co.kr/)
 * [clovanote](https://clovanote.naver.com/)
 * [copilot](https://copilot.microsoft.com/)
+* [coupang](https://www.coupang.com/)
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
