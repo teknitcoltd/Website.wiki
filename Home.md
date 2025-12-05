@@ -27,6 +27,7 @@
 * [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)
 * [카카오톡](https://download-forum.co.kr/entry/kakaotalk)
 * [코원하우스](https://www.coone.co.kr/)
+* [털린 내 정보 찾기 서비스](https://kidc.eprivacy.go.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)
