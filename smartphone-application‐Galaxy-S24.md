@@ -1,7 +1,7 @@
 * [대한민국 모바일 신분증](https://play.google.com/store/search?q=%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%8B%A0%EB%B6%84%EC%A6%9D&c=apps)
 * [모바일 건강보험증](https://play.google.com/store/search?q=%EB%AA%A8%EB%B0%94%EC%9D%BC+%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EC%A6%9D&c=apps)
 * [삼성 월렛](https://play.google.com/store/apps/details?id=com.samsung.android.spay)
-* [시티즌코난](https://play.google.com/store/search?q=%EC%BD%94%EB%82%9C%EC%95%B1&c=apps)
+* [시티즌코난](https://play.google.com/store/apps/details?id=com.infinigru.phishingeyes.premium)
 * [신한은행 SOL뱅크-스마트폰 뱅킹](https://play.google.com/store/apps/details?id=com.shinhan.sbanking)
 * [신한은행 SOL페이-신한카드](https://play.google.com/store/apps/details?id=com.shcard.smartpay)
 * [실손24](https://play.google.com/store/search?q=%EC%8B%A4%EC%86%9024&c=apps)
