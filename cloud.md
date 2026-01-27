@@ -2,6 +2,7 @@
 * [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
+* [dnflehdsp[우리동네]](https://drive.google.com/drive/folders/1pU6t8l1qstl2BKj_jcA9vJJpKjBfJISM)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [glove knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
