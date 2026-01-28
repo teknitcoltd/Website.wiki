@@ -9,6 +9,7 @@
 * [AppSheet](https://play.google.com/store/search?q=appsheet+app&c=apps)
 * [Galaxy wearable](https://play.google.com/store/search?q=wearable+galaxy&c=apps)
 * [Google Home](https://play.google.com/store/search?q=home&c=apps)
+* [Google 번역](https://play.google.com/store/search?q=%EB%B2%88%EC%97%AD%EA%B8%B0+%EA%B5%AC%EA%B8%80&c=apps)
 * [Google assistant](https://play.google.com/store/search?q=%EC%96%B4%EC%8B%9C%EC%8A%A4%ED%84%B4%ED%8A%B8+%EC%95%B1&c=apps)
 * [Google drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs)
 * [Google gemini](https://play.google.com/store/apps/details?id=com.google.android.apps.bard)
