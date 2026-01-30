@@ -1,5 +1,6 @@
 * [1956/도미/청포도사랑](https://www.youtube.com/watch?v=Jno83bes-38)
 * [1968/정원/무작정걷고싶어](https://www.youtube.com/watch?v=0VwBss-6OI4)
+* [1969/김추자/님은 먼 곳에](https://www.youtube.com/watch?v=tY1807LpFj4)
 * [1969/박건/사랑은계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
 * [1969/나훈아/임 그리워](https://www.youtube.com/watch?v=aq4yTzK-JYU)
 * [1972/남진/님과함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
