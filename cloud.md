@@ -1,8 +1,8 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
 * [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
+* [dbvudfl](https://drive.google.com/drive/folders/1Is8WLPb1FKE-dSOH9zbAcJXzX-NNyEq0)-CAMERA
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
-* [dnflehdsp](https://drive.google.com/drive/folders/1pU6t8l1qstl2BKj_jcA9vJJpKjBfJISM)-CAMERA
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [glove knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
