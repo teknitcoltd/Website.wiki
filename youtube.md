@@ -31,7 +31,8 @@
 * [El Condor Pasa/Leo Rojas](https://www.youtube.com/watch?v=GIjWI9dgPrY)
 * [1967/왕우/의리의 사나이 외팔이](https://www.dailymotion.com/video/x8iar0c)
 * [The Chinese Boxer](https://www.youtube.com/watch?v=R5EQJL3PDsA)
-
+* [부동산TV](https://www.youtube.com/@TV-cj5bn)
+* [대안동48](https://www.youtube.com/watch?v=XIRPy-wo398)
 
 
 
