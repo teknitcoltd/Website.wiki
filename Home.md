@@ -78,7 +78,7 @@
 * [LG hellovision](https://www.lghellovision.net/)
 * [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
-* [misumi](https://kr.misumi-ec.com/)
+* [MiSUMi](https://kr.misumi-ec.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
