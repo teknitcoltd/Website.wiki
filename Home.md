@@ -51,7 +51,7 @@
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
-* [dongsung](http://www.dong-sung.co.kr/)
+* [dong-sung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
