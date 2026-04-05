@@ -12,7 +12,7 @@
 * [KBsec](https://docs.google.com/spreadsheets/d/1Q3zn3pqBo00lnKGNb8vqQAiCHhAjWWynqBetEPToCIM/edit?usp=sharing)
 * [korbit](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [lyrics](https://drive.google.com/drive/folders/1PIkbk-_ciesVZdVg-gnOn3Nhud-zlAJ7)
-* [microsoft](https://onedrive.live.com/?id=root&cid=B3313DA0091A6176&sb=name&sd=1)
+* [microsoft](https://1drv.ms/f/c/B3313DA0091A6176/IgC-3BslwmTuRbS52cxgmYonAT5Qcc2bB3WFDEPdAGnIawk?e=gAMxGZ)
 * [MP3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [MP4](https://drive.google.com/drive/folders/1-ySvVCyA-nCapLjcmUnWnrN8Wsk8uakV)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
