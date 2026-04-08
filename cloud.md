@@ -5,8 +5,8 @@
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
-* [fx함수](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)
-* [Git용어](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)
+* [fx](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)-function
+* [Git](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)-terminology
 * [glove knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [instagram](https://www.instagram.com/teknitcoltd)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
