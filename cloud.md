@@ -23,6 +23,7 @@
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
 * [shorts](https://www.youtube.com/@zkzkdhxhr25/shorts)
+* [smart phone](url)
 * [smart phone](https://drive.google.com/drive/folders/1nVQ3ySTTGbyAEGAxPdGKT98rizh005qi?usp=sharing)-DCIM
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
