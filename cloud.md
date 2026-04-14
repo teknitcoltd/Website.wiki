@@ -5,6 +5,7 @@
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
+* [fe](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)-iron-steel
 * [fx](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)-function
 * [Git](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)-terminology
 * [glove knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
@@ -23,7 +24,6 @@
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
 * [shorts](https://www.youtube.com/@zkzkdhxhr25/shorts)
-* [technology](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
