@@ -45,6 +45,7 @@
 * [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
+* [Claude](https://claude.ai/)
 * [clovanote](https://clovanote.naver.com/)
 * [copilot](https://copilot.microsoft.com/)
 * [coupang](https://www.coupang.com/)
