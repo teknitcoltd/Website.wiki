@@ -3,6 +3,7 @@
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
+* [국민비서](https://www.ips.go.kr/)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr/)
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
