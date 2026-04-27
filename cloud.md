@@ -25,7 +25,7 @@
 * [rhwp](https://edwardkim.github.io/rhwp/)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
 * [shorts](https://www.youtube.com/@zkzkdhxhr25/shorts)
-* [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
+* [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)-terminology
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
