@@ -1,6 +1,7 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
 * [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
+* [dbvudfl](https://www.youtube.com/@dbvudfl/)
 * [dbvudfl](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)-CAMERA
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -24,12 +25,12 @@
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
-* [shorts](https://www.youtube.com/@zkzkdhxhr25/shorts)
+* [shorts](https://www.youtube.com/@dbvudfl/shorts)
 * [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)-terminology
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
-* [zkzkdhxhr25](https://www.youtube.com/@zkzkdhxhr25)
 * [zkzkdhxhr2026](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
+* [zkzkdhxhr25](https://www.youtube.com/@zkzkdhxhr25)
 
 
