@@ -29,4 +29,4 @@
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
-* [zkzkdhxhr2026](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
+* [zero-2026](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
