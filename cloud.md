@@ -1,5 +1,5 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
-* [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
+* [buzzword](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [dbvudfl](https://www.youtube.com/@dbvudfl/videos)
 * [dbvudfl](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)-CAMERA
