@@ -35,7 +35,7 @@
 * [대안동48](https://www.youtube.com/watch?v=XIRPy-wo398)
 * [장갑만드는기계](https://www.youtube.com/watch?v=4_J0RU3IX2A)
 * [양말만드는기계](https://www.youtube.com/watch?v=WdkGV0quUTE)
-
+* [동성정밀](https://www.youtube.com/watch?v=0Xct42_b17A)
 
 
 
