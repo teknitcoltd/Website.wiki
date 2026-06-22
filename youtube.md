@@ -4,7 +4,7 @@
 * [1969/나훈아/임 그리워](https://www.youtube.com/watch?v=aq4yTzK-JYU)
 * [1969/박건/사랑은계절따라](https://www.youtube.com/watch?v=Q8PKVelyV4U&list=RDQ8PKVelyV4U&start_radio=1)
 * [1972/남진/님과함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
-* [1974/정미조/휘파람을 부세요](https://www.youtube.com/watch?v=TYnMOwnQJuM)
+* [1974/정미조/휘파람을 부세요](https://www.youtube.com/watch?v=0LLFVx523rw&list=RD0LLFVx523rw&start_radio=1)
 * [1975/이종용/너](https://www.youtube.com/watch?v=CJYnSmwJkX4)
 * [1976/투에이스/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
