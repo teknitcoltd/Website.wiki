@@ -2,9 +2,9 @@
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
+* [국민건강보험](http://www.nhis.or.kr/nhis/index.do)
 * [국민비서](https://www.ips.go.kr/)
-* [국민연금공단](https://www.nps.or.kr/main.do)
+* [국민연금](https://www.nps.or.kr/main.do)
 * [굽네치킨](https://goobne.co.kr/)
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
 * [동양인쇄문구](http://kingpr.inspi.kr/)
