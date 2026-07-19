@@ -54,7 +54,6 @@
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)-AXZ Corp
 * [DB손해보험](https://www.idbins.com/)
-* [dong-sung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
