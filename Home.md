@@ -19,6 +19,7 @@
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)
+* [인제대학교 족보도서관](https://genealogy.inje.ac.kr/reader_responsive/index.php?u=9ED222C3-DFA2-3A08-AC83-4E73129611E7&display=both#page/90)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)
