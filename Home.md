@@ -1,5 +1,5 @@
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](https://drive.google.com/drive/folders/1kQm7p1EyMuelVp96iWl2szMrfpE3fIuz)-2-61
+* [경주시립도서관](https://jokbo.gyeongju.go.kr/)-2-61
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
