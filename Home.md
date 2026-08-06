@@ -91,7 +91,7 @@
 * [richcos](http://www.richcos.co.kr/)-짱구네
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsung life](https://www.samsunglife.com/)
+* [samsung life](https://www.samsunglife.com/)-간편비밀번호
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
