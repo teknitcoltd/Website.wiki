@@ -5,9 +5,9 @@
 * [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
-* [fe](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)-iron-steel
-* [fx](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)-function
-* [Git](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)-terminology
+* [fe](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)
+* [fx](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)
+* [Git](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)
 * [glove knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [instagram](https://www.instagram.com/teknitcoltd)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
@@ -24,7 +24,7 @@
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
-* [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)-terminology
+* [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
