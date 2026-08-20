@@ -9,6 +9,7 @@
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
 * [동양인쇄문구](http://kingpr.inspi.kr/)
 * [동행복권](https://dhlottery.co.kr/)
+* [디지털장서각](https://jsg.aks.ac.kr/dir/view?dataId=ARC_kh2_je_a_vsu_B9C%5E113_000)-기묘명현록(己卯名賢錄)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [모바일신분증](https://www.mobileid.go.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
