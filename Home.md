@@ -35,7 +35,7 @@
 * [한국금거래소](https://www.koreagoldx.co.kr/)
 * [한국부동산원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)
-* [한국역대인물종합정보시스템](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=P)
+* [한국역대인물종합정보시스템](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=P)-이해(李蟹)
 * [한국의 과거급제자](https://kdp.aks.ac.kr/inde/main?itemId=8)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한국MBTI심리연구소](https://kmbti.co.kr/)
