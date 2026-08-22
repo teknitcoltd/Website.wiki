@@ -21,7 +21,7 @@
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
-* [reference](https://docs.google.com/spreadsheets/d/1a5LdOiJGqTPUOGYG1SS-_yfRtZPTkO10KIXoPWYb6_M/edit?usp=sharing)
+* [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
 * [schedule](https://docs.google.com/spreadsheets/d/1qACipE8e6hpOYN8YqLDSMpt5_lmP6qsP8LZDC36XcUc/edit?usp=sharing)
 * [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
