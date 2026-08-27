@@ -16,7 +16,7 @@
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [실손24](https://www.silson24.or.kr/)
 * [아이비의원](http://www.ibplastic.co.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-LTE 든든아이즈 200분/3.5G
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)
