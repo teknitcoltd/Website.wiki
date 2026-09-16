@@ -54,8 +54,9 @@
 * [copilot](https://copilot.microsoft.com/)
 * [coupang](https://www.coupang.com/)
 * [danawa](http://www.danawa.com/)
-* [daum](https://www.daum.net/)-Daum Corp
+* [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
+* [Digital X](https://www.korbit.co.kr/trade/?market=btc-krw)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
@@ -76,7 +77,6 @@
 * [kia](https://update.kia.com/KR/KO/Main)
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
-* [korbit](https://www.korbit.co.kr/trade/?market=btc-krw)-Digital X Co
 * [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)
