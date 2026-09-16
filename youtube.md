@@ -31,7 +31,7 @@
 * [El Condor Pasa/Leo Rojas](https://www.youtube.com/watch?v=GIjWI9dgPrY)
 * [1967/왕우/의리의 사나이 외팔이](https://www.dailymotion.com/video/x8iar0c)
 * [The Chinese Boxer](https://www.youtube.com/watch?v=R5EQJL3PDsA)
-* [부동산TV](https://www.youtube.com/@TV-cj5bn)
+* [비밀매물부동산TV](https://www.youtube.com/@TV-cj5bn)
 * [대안동48](https://www.youtube.com/watch?v=XIRPy-wo398)
 * [장갑만드는기계](https://www.youtube.com/watch?v=4_J0RU3IX2A)
 * [양말만드는기계](https://www.youtube.com/watch?v=WdkGV0quUTE)
