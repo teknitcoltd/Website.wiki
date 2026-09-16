@@ -56,7 +56,7 @@
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
-* [Digital X](https://www.korbit.co.kr/trade/?market=btc-krw)
+* [Digital X](https://digitalx.miraeasset.com/trade/?market=btc-krw)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
