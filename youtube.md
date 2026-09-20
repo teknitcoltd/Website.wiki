@@ -13,6 +13,7 @@
 * [남진](https://www.youtube.com/watch?v=YQgI-eGeOvE)
 * [배호](https://www.youtube.com/watch?v=oNQ885w3NMA)
 * [송대관](https://www.youtube.com/watch?v=AN4l-Ig4lLA&list=PLkYiDjUTyZt6oJg25YPWfL76uvQct5vuo&index=2)
+* [조영남](https://www.youtube.com/watch?v=GRrfL9g3Yxc&list=RDGRrfL9g3Yxc&start_radio=1)
 * [현철](https://www.youtube.com/watch?v=Mv2RrN15YOY&list=RDMv2RrN15YOY&start_radio=1)
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
