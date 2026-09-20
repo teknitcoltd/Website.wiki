@@ -9,7 +9,7 @@
 * [1976/투에이스/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=V9JkZxgMIto&list=RDV9JkZxgMIto&start_radio=1)
-* [나훈아](https://www.youtube.com/watch?v=2hbYTj0Ug8s)
+* [나훈아](https://www.youtube.com/watch?v=wJhWitelZGo)
 * [남진](https://www.youtube.com/watch?v=YQgI-eGeOvE)
 * [배호](https://www.youtube.com/watch?v=oNQ885w3NMA)
 * [송대관](https://www.youtube.com/watch?v=AN4l-Ig4lLA&list=PLkYiDjUTyZt6oJg25YPWfL76uvQct5vuo&index=2)
