@@ -15,6 +15,7 @@
 * [송대관](https://www.youtube.com/watch?v=AN4l-Ig4lLA&list=PLkYiDjUTyZt6oJg25YPWfL76uvQct5vuo&index=2)
 * [조영남](https://www.youtube.com/watch?v=GRrfL9g3Yxc&list=RDGRrfL9g3Yxc&start_radio=1)
 * [현철](https://www.youtube.com/watch?v=Mv2RrN15YOY&list=RDMv2RrN15YOY&start_radio=1)
+* [대학가요제](https://www.youtube.com/watch?v=dH_L9cYYOZU&list=RDdH_L9cYYOZU&start_radio=1)
 * [통기타 플레이리스트](https://www.youtube.com/watch?v=VD_pg2qStnE&list=RDVD_pg2qStnE&start_radio=1)
 * [흘러간옛노래듣기 추억의가요](https://www.youtube.com/watch?v=6Wg7ViXuyTg)
 * [추억의 60년대](https://www.youtube.com/watch?v=52YK6pT_qEY)
