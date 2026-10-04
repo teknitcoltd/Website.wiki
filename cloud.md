@@ -1,5 +1,5 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
-* [briefing](https://docs.google.com/spreadsheets/d/1n41hCDbeEvVqE-cYc5Hi8D_v1jIsOba_2MWxtm7yc8o/edit?usp=sharing)
+* [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [dbvudfl](https://www.youtube.com/@dbvudfl/featured)
 * [dbvudfl](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)-CAMERA
@@ -24,7 +24,8 @@
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
-* [schedule](https://docs.google.com/spreadsheets/d/1jBZhyHkfSvCiNiySuVBt75Ovbs3W3PoYXd5dpH3JZ48/edit?usp=sharing)
+* [schedule](https://docs.google.com/spreadsheets/d/1MPI59FchpEBUpqvTKZVdK7IojhRS0bR-VmRXVR1v1x0/edit?usp=sharing
+)
 * [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
