@@ -1,4 +1,4 @@
-* [AODRKASKAN](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)
+* [AODRKASKAN[맹감나무]](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?gid=853683780#gid=853683780)-spreadsheet
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [dbvudfl](https://www.youtube.com/@dbvudfl/featured)
@@ -31,4 +31,4 @@
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
-* [ZHDSKANF](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
+* [ZHDSKANF[콩나물]](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
