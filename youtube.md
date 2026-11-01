@@ -6,7 +6,7 @@
 * [1972/남진/님과함께](https://www.youtube.com/watch?v=qwwgIU8LfXA&list=RDqwwgIU8LfXA&start_radio=1)
 * [1974/정미조/휘파람을 부세요](https://www.youtube.com/watch?v=0LLFVx523rw&list=RD0LLFVx523rw&start_radio=1)
 * [1975/이종용/너](https://www.youtube.com/watch?v=CJYnSmwJkX4)
-* [1976/투에이스/빗속을둘이서](https://www.youtube.com/watch?v=-D5Tin-Vonw)
+* [1976/투에이스/빗속을둘이서](https://www.youtube.com/watch?v=IWUkwHwqK5w&list=OLAK5uy_l5382V_q6HWrp43rHzj4YKd3IKi2kmCdc)
 * [1977/김국환/꽃순이](https://www.youtube.com/watch?v=wE3HXM-fjKg)
 * [1984/김원중/바위섬](https://www.youtube.com/watch?v=V9JkZxgMIto&list=RDV9JkZxgMIto&start_radio=1)
 * [나훈아](https://www.youtube.com/watch?v=wJhWitelZGo)
