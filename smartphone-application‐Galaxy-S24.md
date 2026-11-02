@@ -24,6 +24,8 @@
 * [KB스타뱅킹](https://play.google.com/store/apps/details?id=com.kbstar.kbbank)
 * [KB증권 M-able(마블)-대표MTS](https://play.google.com/store/apps/details?id=com.kbsec.mts.iplustarngm2)
 * [Korbit-가상자산 거래소](https://play.google.com/store/apps/details?id=com.korbit.exchange)
+* [microsoft swiftkey AI 키보드](https://play.google.com/store/search?q=microsoft+swiftkey+%ED%82%A4%EB%B3%B4%EB%93%9C&c=apps
+)
 * [pass by SKT](https://play.google.com/store/search?q=pass+skt&c=apps)
 * [QR code scanner&Reader](https://play.google.com/store/apps/details?id=cn.kyszd120.qrscanner)
 * [Threads](https://play.google.com/store/apps/details?id=com.instagram.barcelona)
