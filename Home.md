@@ -58,7 +58,7 @@
 * [copilot](https://copilot.microsoft.com/)
 * [coupang](https://www.coupang.com/)
 * [danawa](http://www.danawa.com/)
-* [daum](https://www.daum.net/)
+* [Daum](https://www.daum.net/)-Corp
 * [DB손해보험](https://www.idbins.com/)
 * [Digital X](https://digitalx.miraeasset.com/trade/?market=btc-krw)
 * [dreamwiz](https://www1.dreamwiz.com/)
