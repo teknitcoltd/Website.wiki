@@ -67,7 +67,7 @@
 * [eVOP](https://evote.ksd.or.kr/)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
-* [google](https://www.google.co.kr/)
+* [Google](https://www.google.co.kr/)
 * [HANCOM](https://www.hancom.com/)
 * [hidigital](https://www.hidigital.co.kr/)
 * [hipass](https://www.hipass.co.kr/)
