@@ -66,7 +66,7 @@
 * [ecount](https://www.ecount.com/kr/)
 * [eVOP](https://evote.ksd.or.kr/)
 * [facebook](https://www.facebook.com/)
-* [github](https://github.com/)
+* [GitHub](https://github.com/)
 * [Google](https://www.google.co.kr/)
 * [HANCOM](https://www.hancom.com/)
 * [hidigital](https://www.hidigital.co.kr/)
