@@ -1,6 +1,6 @@
 * [11번가](https://www.11st.co.kr/)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](https://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&sfl=wr_6&stx=118&stx1=%EC%9D%B4&sfidx=1#page/65)-1978年(戊午)刊-總2-61-士翰(사한)-評3-177
+* [경주시립도서관](https://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&sfl=wr_6&stx=118&stx1=%EC%9D%B4&sfidx=1#page/65)
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)
@@ -10,14 +10,14 @@
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
 * [동양인쇄문구](http://kingpr.inspi.kr/)
 * [동행복권](https://dhlottery.co.kr/)
-* [디지털장서각](https://jsg.aks.ac.kr/dir/view?dataId=ARC_kh2_je_a_vsu_B9C%5E113_000)-기묘명현록(己卯名賢錄)
+* [디지털장서각](https://jsg.aks.ac.kr/dir/view?dataId=ARC_kh2_je_a_vsu_B9C%5E113_000)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [모바일신분증](https://www.mobileid.go.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [실손24](https://www.silson24.or.kr/)
 * [아이비의원](http://www.ibplastic.co.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-LTE 든든아이즈 200분/3.5G
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)
@@ -36,9 +36,9 @@
 * [한국금거래소](https://www.koreagoldx.co.kr/)
 * [한국부동산원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)
-* [한국역대인물종합정보시스템](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=P)-이해(李蟹)
+* [한국역대인물종합정보시스템](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=P)
 * [한국예탁결제원](https://www.ksd.or.kr/ko/)
-* [한국의 과거급제자](https://kdp.aks.ac.kr/inde/indeData?itemId=8&gubun=%EC%A1%B0%EC%84%A0%EC%83%9D%EC%9B%90&gubun2=%EC%97%B0%EC%82%B0%EA%B5%B0(1495~1506)&gubun3=1504%EB%85%84(%EC%97%B0%EC%82%B0%EA%B5%B0%2010)%20%EC%8B%9D%EB%85%84%EC%8B%9C&gubun4=&id=POKS.PEOPLE.exm_ppl.EXM_SA_6JOa_1504_001640&pageUnit=100&pageIndex=1)-이해(李蟹)
+* [한국의 과거급제자](https://kdp.aks.ac.kr/inde/indeData?itemId=8&gubun=%EC%A1%B0%EC%84%A0%EC%83%9D%EC%9B%90&gubun2=%EC%97%B0%EC%82%B0%EA%B5%B0(1495~1506)&gubun3=1504%EB%85%84(%EC%97%B0%EC%82%B0%EA%B5%B0%2010)%20%EC%8B%9D%EB%85%84%EC%8B%9C&gubun4=&id=POKS.PEOPLE.exm_ppl.EXM_SA_6JOa_1504_001640&pageUnit=100&pageIndex=1)
 * [한국장학재단](https://www.kosaf.go.kr/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한국MBTI심리연구소](https://kmbti.co.kr/)
@@ -96,10 +96,10 @@
 * [NEXTRADE](https://www.nextrade.co.kr/)-NXT
 * [NH bank](https://banking.nonghyup.com/)
 * [PDF-JPG](https://www.ilovepdf.com/ko)
-* [richcos](http://www.richcos.co.kr/)-짱구네
+* [richcos](http://www.richcos.co.kr/)
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsung life](https://www.samsunglife.com/)-간편비밀번호
+* [samsung life](https://www.samsunglife.com/)
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
