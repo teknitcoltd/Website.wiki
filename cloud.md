@@ -31,4 +31,4 @@
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
-* [ZHDSKANF[콩니물](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)-DCIM
+* [ZHDSKANF](https://drive.google.com/drive/folders/16QkJvw7ClbqW9m57eoVFtS1D2SNXihnf?usp=sharing)[콩나물]-DCIM
