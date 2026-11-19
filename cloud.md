@@ -27,7 +27,7 @@
 * [schedule](https://docs.google.com/spreadsheets/d/1MPI59FchpEBUpqvTKZVdK7IojhRS0bR-VmRXVR1v1x0/edit?usp=sharing
 )
 * [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
-* [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
+* [TEKNITCOLTD](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
