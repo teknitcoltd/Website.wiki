@@ -4,7 +4,7 @@
 * [DBVUDFL](https://www.youtube.com/@dbvudfl/featured)
 * [DBVUDFL](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)[유평리]-CAMERA
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
-* [dlatjdfleodksehd](https://www.youtube.com/@dlatjdfleodksehd)
+* [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [fe](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)
