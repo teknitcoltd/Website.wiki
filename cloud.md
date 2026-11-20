@@ -3,7 +3,6 @@
 * [CJDCNS](https://drive.google.com/drive/folders/1yNBhjPsEjdM4Mr8_mpUPbOGJ5X0xekb2?usp=sharing)[청춘]-CAMERA
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [DBVUDFL](https://www.youtube.com/@dbvudfl/featured)
-* [DBVUDFL](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)[유평리]-CAMERA
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
