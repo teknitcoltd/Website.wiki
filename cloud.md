@@ -1,5 +1,6 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?usp=sharing)-spreadsheet
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
+* [CJDCNS](https://drive.google.com/drive/folders/1yNBhjPsEjdM4Mr8_mpUPbOGJ5X0xekb2?usp=sharing)[청춘]-CAMERA
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [DBVUDFL](https://www.youtube.com/@dbvudfl/featured)
 * [DBVUDFL](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)[유평리]-CAMERA
