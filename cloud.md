@@ -2,7 +2,6 @@
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [DBVUDFL](https://www.youtube.com/@dbvudfl)
-* [DBVUDFL](https://drive.google.com/drive/folders/1XnvDIU1q9uIQW6RpSkikKsRwUxpQ8IAm?usp=sharing)[유평리]-CAMERA
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -29,6 +28,7 @@
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd1)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [teknitcoltd](https://1drv.ms/f/c/B3313DA0091A6176/IgC-3BslwmTuRbS52cxgmYonAT5Qcc2bB3WFDEPdAGnIawk?e=gAMxGZ)-background-photos
+* [teknitcoltd](https://drive.google.com/drive/folders/1XnvDIU1q9uIQW6RpSkikKsRwUxpQ8IAm?usp=sharing)-CAMERA
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
