@@ -2,7 +2,7 @@
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
 * [DBVUDFL](https://www.youtube.com/@dbvudfl)
-* [DBVUDFL](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1AWK4GPPBbM0yXco5c8en6TM?e=fALRRA)[유평리]-CAMERA
+* [DBVUDFL](https://drive.google.com/drive/folders/1XnvDIU1q9uIQW6RpSkikKsRwUxpQ8IAm?usp=sharing)[유평리]-CAMERA
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -21,7 +21,6 @@
 * [MP4](https://drive.google.com/drive/folders/1xlfyS1mG4RWt6G55lTiTBLH0-RTahFuQ?usp=sharing)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
-* [QNCJSFH](https://1drv.ms/f/c/3b7571de511c5f24/IgDfPqnxyE3MQrbv7ga2inKlASP2rIySpdgjWodalf4UOKw?e=H1XqVL)[부천로]-CAMERA
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
