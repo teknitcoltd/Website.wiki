@@ -27,7 +27,6 @@
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd1)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [teknitcoltd](https://1drv.ms/f/c/B3313DA0091A6176/IgC-3BslwmTuRbS52cxgmYonAT5Qcc2bB3WFDEPdAGnIawk?e=gAMxGZ)-background-photos
-* [teknitcoltd](https://drive.google.com/drive/folders/1XnvDIU1q9uIQW6RpSkikKsRwUxpQ8IAm?usp=sharing)-CAMERA
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
 * [XLSX](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ)
