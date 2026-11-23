@@ -26,7 +26,7 @@
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)
 * [자동차검사예약](https://www.cyberts.kr/)
-* [전기 가스요금 통합 조회 플랫폼](https://www.billkorea.co.kr/)
+* [전기.가스요금 통합 조회 플랫폼](https://www.billkorea.co.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)
