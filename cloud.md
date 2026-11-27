@@ -1,6 +1,7 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?usp=sharing)-spreadsheet
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
+* [DBVUDFL](https://drive.google.com/drive/folders/1UzDp-vwxIc0XAYV0rhazK0zpRaNjCDe4?usp=sharing)[유평리]
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
