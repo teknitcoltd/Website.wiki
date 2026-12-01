@@ -1,4 +1,3 @@
-* [11번가](https://www.11st.co.kr/)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](https://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&sfl=wr_6&stx=118&stx1=%EC%9D%B4&sfidx=1#page/65)
 * [경주이씨중앙화수회](http://gjlee.org/)
