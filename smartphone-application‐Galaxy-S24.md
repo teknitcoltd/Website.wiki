@@ -7,7 +7,7 @@
 * [실손24](https://play.google.com/store/search?q=%EC%8B%A4%EC%86%9024&c=apps)
 * [정부24](https://play.google.com/store/search?q=%EC%A0%95%EB%B6%8024%EC%95%B1%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&c=apps&pli=1)
 * [AppSheet](https://play.google.com/store/search?q=appsheet+app&c=apps)
-* [Claude](https://play.google.com/store/search?q=claude&c=apps)
+* [Claude by  Antthropic](https://play.google.com/store/search?q=claude&c=apps)
 * [Galaxy wearable](https://play.google.com/store/search?q=wearable+galaxy&c=apps)
 * [GitHub](https://play.google.com/store/search?q=github+mobile&c=apps)
 * [Google Home](https://play.google.com/store/search?q=home&c=apps)
