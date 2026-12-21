@@ -6,7 +6,6 @@
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)[대안회]
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [DWG](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
-* [Etc](https://drive.google.com/drive/folders/1ZYRdjpluIPTLSmhhUBQZgdOdeZ55lJwR?usp=sharing)
 * [fe](https://drive.google.com/drive/folders/1NmAW9XkaZgxL4dkeyM1RzMyCQIl2bqba?usp=sharing)
 * [fx](https://drive.google.com/drive/folders/1q-mRlZEs2NzEQCQFOUx6-nHY2cNgQpj2)
 * [Git](https://drive.google.com/drive/folders/1qFndNk6rFMKy1LoNwOKcdnNnwjq-pL5A?usp=drive_link)
