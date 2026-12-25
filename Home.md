@@ -78,6 +78,7 @@
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
+* [Kbank](https://www.kbanknow.com/web/web-home/home/main)
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
