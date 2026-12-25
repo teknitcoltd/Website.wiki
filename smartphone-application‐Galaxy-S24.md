@@ -9,6 +9,7 @@
 * [케이뱅크](https://play.google.com/store/search?q=%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC&c=apps)
 * [AppSheet](https://play.google.com/store/search?q=appsheet+app&c=apps)
 * [Claude by  Antthropic](https://play.google.com/store/search?q=claude&c=apps)
+* [Digital X](https://play.google.com/store/apps/details?id=com.korbit.exchange)
 * [Galaxy wearable](https://play.google.com/store/search?q=wearable+galaxy&c=apps)
 * [GitHub](https://play.google.com/store/search?q=github+mobile&c=apps)
 * [Google Home](https://play.google.com/store/search?q=home&c=apps)
@@ -25,7 +26,6 @@
 * [KB Pay](https://play.google.com/store/apps/details?id=com.kbcard.cxh.appcard)
 * [KB스타뱅킹](https://play.google.com/store/apps/details?id=com.kbstar.kbbank)
 * [KB증권 M-able(마블)-대표MTS](https://play.google.com/store/apps/details?id=com.kbsec.mts.iplustarngm2)
-* [Korbit-가상자산 거래소](https://play.google.com/store/apps/details?id=com.korbit.exchange)
 * [KT eeumcube](https://play.google.com/store/apps/details?id=net.daum.moai)
 * [microsoft swiftkey AI 키보드](https://play.google.com/store/search?q=microsoft+swiftkey+%ED%82%A4%EB%B3%B4%EB%93%9C&c=apps
 )
