@@ -1,7 +1,6 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?usp=sharing)-spreadsheet
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t)
-* [DBVUDFL](https://drive.google.com/drive/folders/1UzDp-vwxIc0XAYV0rhazK0zpRaNjCDe4?usp=sharing)[유평리]
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)[대안회]
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -18,6 +17,7 @@
 * [MP3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [MP4](https://drive.google.com/drive/folders/1pTZeCoBMio5jylPERG9Q47BkMpa0VFaq?usp=sharing)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
+* [QNCJSFH](https://drive.google.com/drive/folders/1D_QqrinQdnP9BxosEmeYcqDHYQMpxhkw?usp=sharing)[부천로]-CAMERA
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
